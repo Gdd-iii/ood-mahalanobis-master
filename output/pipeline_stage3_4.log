@@ -1,0 +1,863 @@
+============================================================
+[Stage 3] Adversarial OOD Training (FGSM, 100 epochs, lr=0.1) + Eval
+============================================================
+--- [3.1] Train: k_plus_1 + fgsm ---
+Config: dataset=cifar10 (K=10) | net=densenet | mode=k_plus_1 | attack=fgsm (eps=0.0314, steps=7) | lambda_ood=0.5 | device=cuda:0 | epochs=100
+[Epoch 001/100] lr=0.10000->0.09998 | Train Loss=1.6243 (ID=1.5603, OOD=0.1280) ID Acc=42.15% Adv Det=98.45% OOD Conf=0.9237 | Val Loss=1.5192 ID Acc=46.99% Adv Det=99.34% OOD Conf=0.9873
+  -> Saved new best checkpoint (score=0.7316) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 002/100] lr=0.09998->0.09990 | Train Loss=0.9919 (ID=0.9892, OOD=0.0055) ID Acc=64.70% Adv Det=99.89% OOD Conf=0.9959 | Val Loss=1.3264 ID Acc=56.70% Adv Det=98.06% OOD Conf=0.9590
+  -> Saved new best checkpoint (score=0.7738) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 003/100] lr=0.09990->0.09978 | Train Loss=0.7847 (ID=0.7824, OOD=0.0047) ID Acc=72.54% Adv Det=99.91% OOD Conf=0.9964 | Val Loss=1.0312 ID Acc=65.00% Adv Det=99.73% OOD Conf=0.9939
+  -> Saved new best checkpoint (score=0.8236) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 004/100] lr=0.09978->0.09961 | Train Loss=0.6511 (ID=0.6487, OOD=0.0048) ID Acc=77.56% Adv Det=99.89% OOD Conf=0.9964 | Val Loss=0.7919 ID Acc=72.59% Adv Det=99.98% OOD Conf=0.9974
+  -> Saved new best checkpoint (score=0.8629) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 005/100] lr=0.09961->0.09938 | Train Loss=0.5578 (ID=0.5556, OOD=0.0043) ID Acc=80.74% Adv Det=99.89% OOD Conf=0.9967 | Val Loss=0.8597 ID Acc=71.79% Adv Det=99.43% OOD Conf=0.9767
+[Epoch 006/100] lr=0.09938->0.09911 | Train Loss=0.4974 (ID=0.4955, OOD=0.0040) ID Acc=82.82% Adv Det=99.93% OOD Conf=0.9967 | Val Loss=0.7603 ID Acc=75.44% Adv Det=99.43% OOD Conf=0.9888
+  -> Saved new best checkpoint (score=0.8743) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 007/100] lr=0.09911->0.09880 | Train Loss=0.4559 (ID=0.4541, OOD=0.0038) ID Acc=84.44% Adv Det=99.91% OOD Conf=0.9972 | Val Loss=0.8004 ID Acc=72.40% Adv Det=99.99% OOD Conf=0.9993
+[Epoch 008/100] lr=0.09880->0.09843 | Train Loss=0.4306 (ID=0.4290, OOD=0.0031) ID Acc=85.23% Adv Det=99.95% OOD Conf=0.9974 | Val Loss=0.6321 ID Acc=78.34% Adv Det=99.94% OOD Conf=0.9954
+  -> Saved new best checkpoint (score=0.8914) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 009/100] lr=0.09843->0.09801 | Train Loss=0.4111 (ID=0.4098, OOD=0.0025) ID Acc=85.82% Adv Det=99.97% OOD Conf=0.9978 | Val Loss=0.9263 ID Acc=75.62% Adv Det=86.33% OOD Conf=0.8092
+[Epoch 010/100] lr=0.09801->0.09755 | Train Loss=0.3940 (ID=0.3928, OOD=0.0026) ID Acc=86.52% Adv Det=99.95% OOD Conf=0.9978 | Val Loss=1.6365 ID Acc=58.25% Adv Det=99.46% OOD Conf=0.9824
+[Epoch 011/100] lr=0.09755->0.09704 | Train Loss=0.3862 (ID=0.3848, OOD=0.0027) ID Acc=86.83% Adv Det=99.96% OOD Conf=0.9978 | Val Loss=0.7977 ID Acc=78.12% Adv Det=86.53% OOD Conf=0.8281
+[Epoch 012/100] lr=0.09704->0.09649 | Train Loss=0.3750 (ID=0.3739, OOD=0.0022) ID Acc=87.11% Adv Det=99.96% OOD Conf=0.9981 | Val Loss=0.9289 ID Acc=76.98% Adv Det=82.08% OOD Conf=0.7636
+[Epoch 013/100] lr=0.09649->0.09589 | Train Loss=0.3701 (ID=0.3690, OOD=0.0023) ID Acc=87.39% Adv Det=99.96% OOD Conf=0.9982 | Val Loss=0.6569 ID Acc=78.06% Adv Det=100.00% OOD Conf=0.9999
+[Epoch 014/100] lr=0.09589->0.09524 | Train Loss=0.3625 (ID=0.3614, OOD=0.0021) ID Acc=87.53% Adv Det=99.96% OOD Conf=0.9984 | Val Loss=0.6342 ID Acc=79.50% Adv Det=99.83% OOD Conf=0.9974
+  -> Saved new best checkpoint (score=0.8966) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 015/100] lr=0.09524->0.09455 | Train Loss=0.3545 (ID=0.3535, OOD=0.0021) ID Acc=87.99% Adv Det=99.97% OOD Conf=0.9983 | Val Loss=0.6298 ID Acc=79.29% Adv Det=99.45% OOD Conf=0.9851
+[Epoch 016/100] lr=0.09455->0.09382 | Train Loss=0.3431 (ID=0.3422, OOD=0.0018) ID Acc=88.24% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.7414 ID Acc=76.93% Adv Det=99.40% OOD Conf=0.9853
+[Epoch 017/100] lr=0.09382->0.09304 | Train Loss=0.3380 (ID=0.3373, OOD=0.0015) ID Acc=88.43% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.7672 ID Acc=75.30% Adv Det=100.00% OOD Conf=0.9992
+[Epoch 018/100] lr=0.09304->0.09222 | Train Loss=0.3354 (ID=0.3342, OOD=0.0022) ID Acc=88.47% Adv Det=99.96% OOD Conf=0.9982 | Val Loss=0.6229 ID Acc=79.00% Adv Det=100.00% OOD Conf=0.9984
+[Epoch 019/100] lr=0.09222->0.09135 | Train Loss=0.3250 (ID=0.3241, OOD=0.0017) ID Acc=88.76% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.6239 ID Acc=79.17% Adv Det=99.86% OOD Conf=0.9947
+[Epoch 020/100] lr=0.09135->0.09045 | Train Loss=0.3137 (ID=0.3127, OOD=0.0020) ID Acc=89.41% Adv Det=99.97% OOD Conf=0.9984 | Val Loss=0.6378 ID Acc=79.19% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 021/100] lr=0.09045->0.08951 | Train Loss=0.3063 (ID=0.3055, OOD=0.0017) ID Acc=89.63% Adv Det=99.98% OOD Conf=0.9987 | Val Loss=0.7940 ID Acc=75.23% Adv Det=99.95% OOD Conf=0.9967
+[Epoch 022/100] lr=0.08951->0.08853 | Train Loss=0.2983 (ID=0.2975, OOD=0.0016) ID Acc=89.62% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.6464 ID Acc=81.16% Adv Det=94.16% OOD Conf=0.9114
+[Epoch 023/100] lr=0.08853->0.08751 | Train Loss=0.2955 (ID=0.2945, OOD=0.0022) ID Acc=89.84% Adv Det=99.96% OOD Conf=0.9983 | Val Loss=0.7792 ID Acc=76.68% Adv Det=100.00% OOD Conf=0.9994
+[Epoch 024/100] lr=0.08751->0.08645 | Train Loss=0.2972 (ID=0.2963, OOD=0.0019) ID Acc=89.82% Adv Det=99.96% OOD Conf=0.9985 | Val Loss=0.6813 ID Acc=77.96% Adv Det=100.00% OOD Conf=0.9997
+[Epoch 025/100] lr=0.08645->0.08536 | Train Loss=0.2866 (ID=0.2857, OOD=0.0018) ID Acc=90.25% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.7898 ID Acc=76.20% Adv Det=99.96% OOD Conf=0.9964
+[Epoch 026/100] lr=0.08536->0.08423 | Train Loss=0.2808 (ID=0.2800, OOD=0.0016) ID Acc=90.42% Adv Det=99.98% OOD Conf=0.9986 | Val Loss=0.4980 ID Acc=83.48% Adv Det=99.98% OOD Conf=0.9971
+  -> Saved new best checkpoint (score=0.9173) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 027/100] lr=0.08423->0.08307 | Train Loss=0.2758 (ID=0.2750, OOD=0.0015) ID Acc=90.60% Adv Det=99.99% OOD Conf=0.9987 | Val Loss=0.6029 ID Acc=80.74% Adv Det=99.88% OOD Conf=0.9931
+[Epoch 028/100] lr=0.08307->0.08187 | Train Loss=0.2666 (ID=0.2658, OOD=0.0017) ID Acc=90.95% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=1.1545 ID Acc=75.49% Adv Det=80.76% OOD Conf=0.7823
+[Epoch 029/100] lr=0.08187->0.08065 | Train Loss=0.2627 (ID=0.2620, OOD=0.0015) ID Acc=91.15% Adv Det=99.98% OOD Conf=0.9987 | Val Loss=0.6807 ID Acc=79.12% Adv Det=98.49% OOD Conf=0.9683
+[Epoch 030/100] lr=0.08065->0.07939 | Train Loss=0.2593 (ID=0.2585, OOD=0.0017) ID Acc=91.17% Adv Det=99.98% OOD Conf=0.9986 | Val Loss=0.5025 ID Acc=83.12% Adv Det=99.79% OOD Conf=0.9915
+[Epoch 031/100] lr=0.07939->0.07810 | Train Loss=0.2511 (ID=0.2504, OOD=0.0014) ID Acc=91.36% Adv Det=99.99% OOD Conf=0.9987 | Val Loss=0.5547 ID Acc=82.29% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 032/100] lr=0.07810->0.07679 | Train Loss=0.2498 (ID=0.2490, OOD=0.0015) ID Acc=91.54% Adv Det=99.98% OOD Conf=0.9986 | Val Loss=0.7458 ID Acc=76.67% Adv Det=100.00% OOD Conf=0.9990
+[Epoch 033/100] lr=0.07679->0.07545 | Train Loss=0.2404 (ID=0.2396, OOD=0.0016) ID Acc=91.71% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.6421 ID Acc=79.67% Adv Det=99.90% OOD Conf=0.9926
+[Epoch 034/100] lr=0.07545->0.07409 | Train Loss=0.2337 (ID=0.2329, OOD=0.0017) ID Acc=91.93% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.8189 ID Acc=75.59% Adv Det=100.00% OOD Conf=0.9996
+[Epoch 035/100] lr=0.07409->0.07270 | Train Loss=0.2285 (ID=0.2278, OOD=0.0013) ID Acc=92.21% Adv Det=99.99% OOD Conf=0.9988 | Val Loss=0.6695 ID Acc=79.26% Adv Det=100.00% OOD Conf=0.9974
+[Epoch 036/100] lr=0.07270->0.07129 | Train Loss=0.2231 (ID=0.2224, OOD=0.0014) ID Acc=92.38% Adv Det=99.99% OOD Conf=0.9987 | Val Loss=0.5594 ID Acc=82.10% Adv Det=100.00% OOD Conf=0.9995
+[Epoch 037/100] lr=0.07129->0.06986 | Train Loss=0.2196 (ID=0.2187, OOD=0.0017) ID Acc=92.57% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.4877 ID Acc=85.96% Adv Det=96.63% OOD Conf=0.9507
+[Epoch 038/100] lr=0.06986->0.06841 | Train Loss=0.2093 (ID=0.2083, OOD=0.0019) ID Acc=92.90% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.5654 ID Acc=82.22% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 039/100] lr=0.06841->0.06694 | Train Loss=0.2079 (ID=0.2069, OOD=0.0019) ID Acc=92.95% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.6235 ID Acc=80.99% Adv Det=99.98% OOD Conf=0.9985
+[Epoch 040/100] lr=0.06694->0.06545 | Train Loss=0.1994 (ID=0.1987, OOD=0.0014) ID Acc=93.15% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.7536 ID Acc=78.29% Adv Det=99.20% OOD Conf=0.9833
+[Epoch 041/100] lr=0.06545->0.06395 | Train Loss=0.2021 (ID=0.2012, OOD=0.0017) ID Acc=93.13% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.5659 ID Acc=81.88% Adv Det=100.00% OOD Conf=0.9991
+[Epoch 042/100] lr=0.06395->0.06243 | Train Loss=0.1909 (ID=0.1901, OOD=0.0018) ID Acc=93.49% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.8645 ID Acc=75.91% Adv Det=99.99% OOD Conf=0.9962
+[Epoch 043/100] lr=0.06243->0.06091 | Train Loss=0.1863 (ID=0.1857, OOD=0.0013) ID Acc=93.70% Adv Det=99.99% OOD Conf=0.9987 | Val Loss=0.6174 ID Acc=81.73% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 044/100] lr=0.06091->0.05937 | Train Loss=0.1807 (ID=0.1798, OOD=0.0018) ID Acc=93.91% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.5168 ID Acc=83.74% Adv Det=100.00% OOD Conf=0.9977
+  -> Saved new best checkpoint (score=0.9187) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 045/100] lr=0.05937->0.05782 | Train Loss=0.1714 (ID=0.1707, OOD=0.0014) ID Acc=94.08% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.4730 ID Acc=85.71% Adv Det=97.57% OOD Conf=0.9547
+[Epoch 046/100] lr=0.05782->0.05627 | Train Loss=0.1705 (ID=0.1697, OOD=0.0016) ID Acc=94.16% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.5377 ID Acc=83.27% Adv Det=99.97% OOD Conf=0.9939
+[Epoch 047/100] lr=0.05627->0.05471 | Train Loss=0.1646 (ID=0.1638, OOD=0.0016) ID Acc=94.41% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.3786 ID Acc=88.04% Adv Det=99.74% OOD Conf=0.9926
+  -> Saved new best checkpoint (score=0.9389) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 048/100] lr=0.05471->0.05314 | Train Loss=0.1586 (ID=0.1579, OOD=0.0015) ID Acc=94.67% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.8315 ID Acc=77.22% Adv Det=99.14% OOD Conf=0.9825
+[Epoch 049/100] lr=0.05314->0.05157 | Train Loss=0.1554 (ID=0.1546, OOD=0.0017) ID Acc=94.77% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.6716 ID Acc=80.14% Adv Det=100.00% OOD Conf=0.9985
+[Epoch 050/100] lr=0.05157->0.05000 | Train Loss=0.1477 (ID=0.1470, OOD=0.0016) ID Acc=95.11% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.4852 ID Acc=85.19% Adv Det=100.00% OOD Conf=0.9987
+[Epoch 051/100] lr=0.05000->0.04843 | Train Loss=0.1418 (ID=0.1411, OOD=0.0014) ID Acc=95.23% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.5158 ID Acc=84.65% Adv Det=100.00% OOD Conf=0.9985
+[Epoch 052/100] lr=0.04843->0.04686 | Train Loss=0.1378 (ID=0.1370, OOD=0.0016) ID Acc=95.34% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.5170 ID Acc=84.44% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 053/100] lr=0.04686->0.04529 | Train Loss=0.1327 (ID=0.1320, OOD=0.0014) ID Acc=95.48% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.6190 ID Acc=82.41% Adv Det=100.00% OOD Conf=0.9988
+[Epoch 054/100] lr=0.04529->0.04373 | Train Loss=0.1263 (ID=0.1255, OOD=0.0016) ID Acc=95.75% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.5509 ID Acc=83.97% Adv Det=99.99% OOD Conf=0.9983
+[Epoch 055/100] lr=0.04373->0.04218 | Train Loss=0.1232 (ID=0.1224, OOD=0.0015) ID Acc=95.86% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.5555 ID Acc=83.80% Adv Det=100.00% OOD Conf=0.9973
+[Epoch 056/100] lr=0.04218->0.04063 | Train Loss=0.1155 (ID=0.1147, OOD=0.0015) ID Acc=96.26% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.3338 ID Acc=89.57% Adv Det=100.00% OOD Conf=0.9987
+  -> Saved new best checkpoint (score=0.9479) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 057/100] lr=0.04063->0.03909 | Train Loss=0.1085 (ID=0.1079, OOD=0.0014) ID Acc=96.38% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4844 ID Acc=85.05% Adv Det=100.00% OOD Conf=0.9984
+[Epoch 058/100] lr=0.03909->0.03757 | Train Loss=0.1042 (ID=0.1032, OOD=0.0019) ID Acc=96.54% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.4732 ID Acc=85.68% Adv Det=99.98% OOD Conf=0.9976
+[Epoch 059/100] lr=0.03757->0.03605 | Train Loss=0.0974 (ID=0.0967, OOD=0.0014) ID Acc=96.85% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4643 ID Acc=86.13% Adv Det=99.99% OOD Conf=0.9975
+[Epoch 060/100] lr=0.03605->0.03455 | Train Loss=0.0930 (ID=0.0923, OOD=0.0014) ID Acc=96.96% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4522 ID Acc=86.62% Adv Det=100.00% OOD Conf=0.9979
+[Epoch 061/100] lr=0.03455->0.03306 | Train Loss=0.0890 (ID=0.0883, OOD=0.0014) ID Acc=97.03% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4060 ID Acc=87.97% Adv Det=100.00% OOD Conf=0.9977
+[Epoch 062/100] lr=0.03306->0.03159 | Train Loss=0.0798 (ID=0.0791, OOD=0.0015) ID Acc=97.38% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.6136 ID Acc=83.45% Adv Det=99.80% OOD Conf=0.9898
+[Epoch 063/100] lr=0.03159->0.03014 | Train Loss=0.0795 (ID=0.0788, OOD=0.0015) ID Acc=97.44% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.4709 ID Acc=86.55% Adv Det=100.00% OOD Conf=0.9981
+[Epoch 064/100] lr=0.03014->0.02871 | Train Loss=0.0778 (ID=0.0771, OOD=0.0014) ID Acc=97.52% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4452 ID Acc=87.35% Adv Det=99.97% OOD Conf=0.9978
+[Epoch 065/100] lr=0.02871->0.02730 | Train Loss=0.0713 (ID=0.0706, OOD=0.0014) ID Acc=97.75% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4567 ID Acc=86.69% Adv Det=100.00% OOD Conf=0.9978
+[Epoch 066/100] lr=0.02730->0.02591 | Train Loss=0.0637 (ID=0.0630, OOD=0.0014) ID Acc=97.97% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4274 ID Acc=87.88% Adv Det=100.00% OOD Conf=0.9982
+[Epoch 067/100] lr=0.02591->0.02455 | Train Loss=0.0583 (ID=0.0576, OOD=0.0015) ID Acc=98.11% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4526 ID Acc=87.63% Adv Det=99.94% OOD Conf=0.9937
+[Epoch 068/100] lr=0.02455->0.02321 | Train Loss=0.0577 (ID=0.0569, OOD=0.0015) ID Acc=98.20% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.5494 ID Acc=86.04% Adv Det=99.92% OOD Conf=0.9926
+[Epoch 069/100] lr=0.02321->0.02190 | Train Loss=0.0506 (ID=0.0498, OOD=0.0015) ID Acc=98.47% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.4706 ID Acc=87.44% Adv Det=100.00% OOD Conf=0.9987
+[Epoch 070/100] lr=0.02190->0.02061 | Train Loss=0.0467 (ID=0.0459, OOD=0.0015) ID Acc=98.53% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.4292 ID Acc=88.62% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 071/100] lr=0.02061->0.01935 | Train Loss=0.0450 (ID=0.0443, OOD=0.0013) ID Acc=98.61% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.3983 ID Acc=89.20% Adv Det=100.00% OOD Conf=0.9971
+[Epoch 072/100] lr=0.01935->0.01813 | Train Loss=0.0387 (ID=0.0381, OOD=0.0014) ID Acc=98.88% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.4166 ID Acc=88.72% Adv Det=100.00% OOD Conf=0.9980
+[Epoch 073/100] lr=0.01813->0.01693 | Train Loss=0.0357 (ID=0.0350, OOD=0.0013) ID Acc=98.91% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.4371 ID Acc=88.67% Adv Det=99.97% OOD Conf=0.9973
+[Epoch 074/100] lr=0.01693->0.01577 | Train Loss=0.0316 (ID=0.0310, OOD=0.0013) ID Acc=99.04% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.4748 ID Acc=88.78% Adv Det=100.00% OOD Conf=0.9980
+[Epoch 075/100] lr=0.01577->0.01464 | Train Loss=0.0283 (ID=0.0277, OOD=0.0012) ID Acc=99.17% Adv Det=100.00% OOD Conf=0.9988 | Val Loss=0.3970 ID Acc=89.52% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 076/100] lr=0.01464->0.01355 | Train Loss=0.0262 (ID=0.0256, OOD=0.0012) ID Acc=99.22% Adv Det=100.00% OOD Conf=0.9988 | Val Loss=0.4150 ID Acc=89.60% Adv Det=100.00% OOD Conf=0.9980
+  -> Saved new best checkpoint (score=0.9480) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 077/100] lr=0.01355->0.01249 | Train Loss=0.0199 (ID=0.0194, OOD=0.0011) ID Acc=99.47% Adv Det=100.00% OOD Conf=0.9989 | Val Loss=0.4005 ID Acc=90.44% Adv Det=100.00% OOD Conf=0.9989
+  -> Saved new best checkpoint (score=0.9522) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 078/100] lr=0.01249->0.01147 | Train Loss=0.0177 (ID=0.0172, OOD=0.0011) ID Acc=99.51% Adv Det=100.00% OOD Conf=0.9989 | Val Loss=0.4677 ID Acc=88.81% Adv Det=100.00% OOD Conf=0.9990
+[Epoch 079/100] lr=0.01147->0.01049 | Train Loss=0.0155 (ID=0.0150, OOD=0.0010) ID Acc=99.63% Adv Det=100.00% OOD Conf=0.9990 | Val Loss=0.3593 ID Acc=91.41% Adv Det=100.00% OOD Conf=0.9989
+  -> Saved new best checkpoint (score=0.9570) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 080/100] lr=0.01049->0.00955 | Train Loss=0.0110 (ID=0.0105, OOD=0.0010) ID Acc=99.74% Adv Det=100.00% OOD Conf=0.9990 | Val Loss=0.3548 ID Acc=91.56% Adv Det=100.00% OOD Conf=0.9991
+  -> Saved new best checkpoint (score=0.9578) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 081/100] lr=0.00955->0.00865 | Train Loss=0.0096 (ID=0.0092, OOD=0.0009) ID Acc=99.78% Adv Det=100.00% OOD Conf=0.9991 | Val Loss=0.3512 ID Acc=91.75% Adv Det=100.00% OOD Conf=0.9989
+  -> Saved new best checkpoint (score=0.9587) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 082/100] lr=0.00865->0.00778 | Train Loss=0.0066 (ID=0.0062, OOD=0.0009) ID Acc=99.88% Adv Det=100.00% OOD Conf=0.9991 | Val Loss=0.3619 ID Acc=91.61% Adv Det=100.00% OOD Conf=0.9991
+[Epoch 083/100] lr=0.00778->0.00696 | Train Loss=0.0042 (ID=0.0038, OOD=0.0008) ID Acc=99.93% Adv Det=100.00% OOD Conf=0.9992 | Val Loss=0.3517 ID Acc=91.84% Adv Det=100.00% OOD Conf=0.9992
+  -> Saved new best checkpoint (score=0.9592) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 084/100] lr=0.00696->0.00618 | Train Loss=0.0035 (ID=0.0031, OOD=0.0007) ID Acc=99.95% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3360 ID Acc=92.37% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9618) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 085/100] lr=0.00618->0.00545 | Train Loss=0.0023 (ID=0.0020, OOD=0.0007) ID Acc=99.98% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3277 ID Acc=92.51% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9626) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 086/100] lr=0.00545->0.00476 | Train Loss=0.0018 (ID=0.0015, OOD=0.0007) ID Acc=99.99% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3322 ID Acc=92.55% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9627) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 087/100] lr=0.00476->0.00411 | Train Loss=0.0015 (ID=0.0012, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3335 ID Acc=92.52% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 088/100] lr=0.00411->0.00351 | Train Loss=0.0014 (ID=0.0011, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3367 ID Acc=92.63% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9631) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 089/100] lr=0.00351->0.00296 | Train Loss=0.0014 (ID=0.0011, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3350 ID Acc=92.57% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 090/100] lr=0.00296->0.00245 | Train Loss=0.0014 (ID=0.0011, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3328 ID Acc=92.59% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 091/100] lr=0.00245->0.00199 | Train Loss=0.0014 (ID=0.0010, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3392 ID Acc=92.55% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 092/100] lr=0.00199->0.00157 | Train Loss=0.0013 (ID=0.0010, OOD=0.0006) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9994 | Val Loss=0.3362 ID Acc=92.60% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 093/100] lr=0.00157->0.00120 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3403 ID Acc=92.58% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 094/100] lr=0.00120->0.00089 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3383 ID Acc=92.51% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 095/100] lr=0.00089->0.00062 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3390 ID Acc=92.49% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 096/100] lr=0.00062->0.00039 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3405 ID Acc=92.44% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 097/100] lr=0.00039->0.00022 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9994 | Val Loss=0.3377 ID Acc=92.65% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9632) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 098/100] lr=0.00022->0.00010 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9994 | Val Loss=0.3432 ID Acc=92.46% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 099/100] lr=0.00010->0.00002 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9994 | Val Loss=0.3404 ID Acc=92.64% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 100/100] lr=0.00002->0.00000 | Train Loss=0.0012 (ID=0.0009, OOD=0.0006) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9994 | Val Loss=0.3395 ID Acc=92.42% Adv Det=100.00% OOD Conf=0.9993
+--- [3.2] Eval: k_plus_1 + fgsm ---
+### adv_k_plus_1_fgsm_densenet_cifar10 (`densenet` on `cifar10`, mode=`k_plus_1`, ID Acc=92.64%)
+
+| OOD Dataset | Score Method | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- |
+| svhn | one_minus_ood | 80.98% | 96.03% | 89.78% | 89.90% | 98.38% |
+| svhn | msp | 65.13% | 95.00% | 89.19% | 91.81% | 97.54% |
+| svhn | energy | 83.03% | 96.92% | 90.57% | 93.68% | 98.69% |
+| tin | one_minus_ood | 59.45% | 92.98% | 86.25% | 93.13% | 92.54% |
+| tin | msp | 35.35% | 88.95% | 82.59% | 91.15% | 86.01% |
+| tin | energy | 50.90% | 90.85% | 83.39% | 92.14% | 89.53% |
+| lsun | one_minus_ood | 73.98% | 95.68% | 89.13% | 95.81% | 95.52% |
+| lsun | msp | 46.03% | 92.08% | 86.29% | 93.65% | 89.84% |
+| lsun | energy | 66.14% | 94.29% | 87.42% | 94.95% | 93.51% |
+| gaussian | one_minus_ood | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | one_minus_ood | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | energy | 100.00% | 100.00% | 99.98% | 100.00% | 100.00% |
+| AVERAGE | one_minus_ood | 82.88% | 96.94% | 93.03% | 95.77% | 97.29% |
+| AVERAGE | msp | 69.30% | 95.21% | 91.61% | 95.32% | 94.68% |
+| AVERAGE | energy | 80.01% | 96.41% | 92.27% | 96.15% | 96.34% |
+
+### Side-by-Side OOD Detection Comparison
+
+| Model / Run | OOD Dataset | Score Method | ID Acc | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | energy | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | gaussian | msp | 94.09% | 85.40% | 97.36% | 95.21% | 99.74% | 67.13% |
+| baseline_odin_densenet_cifar10 | gaussian | odin | 94.09% | 100.00% | 99.77% | 99.52% | 99.98% | 92.74% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | energy | 92.64% | 66.14% | 94.29% | 87.42% | 94.95% | 93.51% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | msp | 92.64% | 46.03% | 92.08% | 86.29% | 93.65% | 89.84% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | one_minus_ood | 92.64% | 73.98% | 95.68% | 89.13% | 95.81% | 95.52% |
+| baseline_odin_densenet_cifar10 | lsun | msp | 94.09% | 69.82% | 95.91% | 90.84% | 96.88% | 94.56% |
+| baseline_odin_densenet_cifar10 | lsun | odin | 94.09% | 96.42% | 99.04% | 95.71% | 99.18% | 98.59% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | energy | 92.64% | 83.03% | 96.92% | 90.57% | 93.68% | 98.69% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | msp | 92.64% | 65.13% | 95.00% | 89.19% | 91.81% | 97.54% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | one_minus_ood | 92.64% | 80.98% | 96.03% | 89.78% | 89.90% | 98.38% |
+| baseline_odin_densenet_cifar10 | svhn | msp | 94.09% | 32.95% | 87.81% | 81.08% | 81.28% | 92.92% |
+| baseline_odin_densenet_cifar10 | svhn | odin | 94.09% | 30.65% | 83.04% | 75.25% | 71.80% | 91.11% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | energy | 92.64% | 50.90% | 90.85% | 83.39% | 92.14% | 89.53% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | msp | 92.64% | 35.35% | 88.95% | 82.59% | 91.15% | 86.01% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | one_minus_ood | 92.64% | 59.45% | 92.98% | 86.25% | 93.13% | 92.54% |
+| baseline_odin_densenet_cifar10 | tin | msp | 94.09% | 61.32% | 94.66% | 89.06% | 95.83% | 92.98% |
+| baseline_odin_densenet_cifar10 | tin | odin | 94.09% | 92.41% | 98.33% | 94.04% | 98.48% | 97.91% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | energy | 92.64% | 100.00% | 100.00% | 99.98% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | uniform | msp | 94.09% | 55.50% | 95.12% | 93.11% | 99.53% | 48.83% |
+| baseline_odin_densenet_cifar10 | uniform | odin | 94.09% | 100.00% | 99.53% | 98.82% | 99.96% | 88.47% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | energy | 92.64% | 80.01% | 96.41% | 92.27% | 96.15% | 96.34% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | msp | 92.64% | 69.30% | 95.21% | 91.61% | 95.32% | 94.68% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | one_minus_ood | 92.64% | 82.88% | 96.94% | 93.03% | 95.77% | 97.29% |
+| baseline_odin_densenet_cifar10 | AVERAGE | msp | 94.09% | 61.00% | 94.17% | 89.86% | 94.65% | 79.28% |
+| baseline_odin_densenet_cifar10 | AVERAGE | odin | 94.09% | 83.90% | 95.94% | 92.67% | 93.88% | 93.77% |
+
+Saved reports: {'json': './output/experiments/adv_ood/adv_k_plus_1_fgsm_densenet_cifar10.json', 'csv': './output/experiments/adv_ood/adv_k_plus_1_fgsm_densenet_cifar10.csv', 'md': './output/experiments/adv_ood/adv_k_plus_1_fgsm_densenet_cifar10.md', 'comparison_md': './output/experiments/adv_ood/adv_k_plus_1_fgsm_densenet_cifar10_comparison.md'}
+--- [3.3] Train: max_entropy + fgsm ---
+Config: dataset=cifar10 (K=10) | net=densenet | mode=max_entropy | attack=fgsm (eps=0.0314, steps=7) | lambda_ood=0.5 | device=cuda:0 | epochs=100
+[Epoch 001/100] lr=0.10000->0.09998 | Train Loss=1.6959 (ID=1.5568, OOD=0.2782) ID Acc=44.86% Adv Det=98.50% OOD Conf=0.7354 | Val Loss=1.2855 ID Acc=54.86% Adv Det=100.00% OOD Conf=0.8551
+  -> Saved new best checkpoint (score=0.7743) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 002/100] lr=0.09998->0.09990 | Train Loss=1.0049 (ID=0.9928, OOD=0.0241) ID Acc=64.74% Adv Det=99.94% OOD Conf=0.8638 | Val Loss=1.1722 ID Acc=59.16% Adv Det=99.89% OOD Conf=0.8620
+  -> Saved new best checkpoint (score=0.7953) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 003/100] lr=0.09990->0.09978 | Train Loss=0.7640 (ID=0.7583, OOD=0.0114) ID Acc=73.52% Adv Det=99.97% OOD Conf=0.8771 | Val Loss=1.0592 ID Acc=64.40% Adv Det=99.97% OOD Conf=0.8862
+  -> Saved new best checkpoint (score=0.8218) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 004/100] lr=0.09978->0.09961 | Train Loss=0.6277 (ID=0.6234, OOD=0.0085) ID Acc=78.53% Adv Det=99.97% OOD Conf=0.8816 | Val Loss=1.1135 ID Acc=63.73% Adv Det=99.81% OOD Conf=0.8632
+[Epoch 005/100] lr=0.09961->0.09938 | Train Loss=0.5579 (ID=0.5543, OOD=0.0073) ID Acc=80.74% Adv Det=99.98% OOD Conf=0.8834 | Val Loss=0.7210 ID Acc=74.60% Adv Det=99.95% OOD Conf=0.8805
+  -> Saved new best checkpoint (score=0.8728) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 006/100] lr=0.09938->0.09911 | Train Loss=0.5129 (ID=0.5096, OOD=0.0066) ID Acc=82.43% Adv Det=99.97% OOD Conf=0.8848 | Val Loss=1.0019 ID Acc=68.45% Adv Det=100.00% OOD Conf=0.8922
+[Epoch 007/100] lr=0.09911->0.09880 | Train Loss=0.4770 (ID=0.4738, OOD=0.0064) ID Acc=83.76% Adv Det=99.94% OOD Conf=0.8859 | Val Loss=0.6941 ID Acc=76.89% Adv Det=99.89% OOD Conf=0.8714
+  -> Saved new best checkpoint (score=0.8839) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 008/100] lr=0.09880->0.09843 | Train Loss=0.4466 (ID=0.4438, OOD=0.0057) ID Acc=84.70% Adv Det=99.97% OOD Conf=0.8866 | Val Loss=0.8539 ID Acc=72.80% Adv Det=99.37% OOD Conf=0.8699
+[Epoch 009/100] lr=0.09843->0.09801 | Train Loss=0.4266 (ID=0.4239, OOD=0.0054) ID Acc=85.59% Adv Det=99.97% OOD Conf=0.8867 | Val Loss=0.6902 ID Acc=77.85% Adv Det=98.73% OOD Conf=0.8273
+[Epoch 010/100] lr=0.09801->0.09755 | Train Loss=0.4133 (ID=0.4106, OOD=0.0052) ID Acc=85.90% Adv Det=99.98% OOD Conf=0.8870 | Val Loss=0.6866 ID Acc=76.79% Adv Det=99.70% OOD Conf=0.8644
+[Epoch 011/100] lr=0.09755->0.09704 | Train Loss=0.3984 (ID=0.3957, OOD=0.0053) ID Acc=86.54% Adv Det=99.97% OOD Conf=0.8873 | Val Loss=0.6267 ID Acc=79.19% Adv Det=100.00% OOD Conf=0.8948
+  -> Saved new best checkpoint (score=0.8960) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 012/100] lr=0.09704->0.09649 | Train Loss=0.3946 (ID=0.3923, OOD=0.0047) ID Acc=86.47% Adv Det=99.98% OOD Conf=0.8880 | Val Loss=0.9037 ID Acc=72.85% Adv Det=100.00% OOD Conf=0.8947
+[Epoch 013/100] lr=0.09649->0.09589 | Train Loss=0.3878 (ID=0.3853, OOD=0.0049) ID Acc=86.75% Adv Det=99.97% OOD Conf=0.8876 | Val Loss=0.9989 ID Acc=70.87% Adv Det=99.75% OOD Conf=0.8548
+[Epoch 014/100] lr=0.09589->0.09524 | Train Loss=0.3773 (ID=0.3752, OOD=0.0042) ID Acc=87.19% Adv Det=99.98% OOD Conf=0.8881 | Val Loss=0.6308 ID Acc=80.25% Adv Det=99.65% OOD Conf=0.8619
+  -> Saved new best checkpoint (score=0.8995) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 015/100] lr=0.09524->0.09455 | Train Loss=0.3703 (ID=0.3684, OOD=0.0038) ID Acc=87.45% Adv Det=99.99% OOD Conf=0.8886 | Val Loss=0.9195 ID Acc=75.41% Adv Det=91.65% OOD Conf=0.7276
+[Epoch 016/100] lr=0.09455->0.09382 | Train Loss=0.3563 (ID=0.3544, OOD=0.0039) ID Acc=87.90% Adv Det=99.99% OOD Conf=0.8881 | Val Loss=0.9296 ID Acc=72.64% Adv Det=99.26% OOD Conf=0.8480
+[Epoch 017/100] lr=0.09382->0.09304 | Train Loss=0.3506 (ID=0.3488, OOD=0.0037) ID Acc=88.05% Adv Det=99.99% OOD Conf=0.8879 | Val Loss=0.7888 ID Acc=74.79% Adv Det=100.00% OOD Conf=0.8876
+[Epoch 018/100] lr=0.09304->0.09222 | Train Loss=0.3483 (ID=0.3465, OOD=0.0035) ID Acc=87.96% Adv Det=99.99% OOD Conf=0.8878 | Val Loss=0.7872 ID Acc=74.36% Adv Det=100.00% OOD Conf=0.8916
+[Epoch 019/100] lr=0.09222->0.09135 | Train Loss=0.3363 (ID=0.3344, OOD=0.0039) ID Acc=88.62% Adv Det=99.97% OOD Conf=0.8879 | Val Loss=0.5998 ID Acc=80.29% Adv Det=100.00% OOD Conf=0.8936
+  -> Saved new best checkpoint (score=0.9014) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 020/100] lr=0.09135->0.09045 | Train Loss=0.3277 (ID=0.3261, OOD=0.0032) ID Acc=88.82% Adv Det=99.98% OOD Conf=0.8887 | Val Loss=0.6512 ID Acc=80.40% Adv Det=98.57% OOD Conf=0.8502
+[Epoch 021/100] lr=0.09045->0.08951 | Train Loss=0.3243 (ID=0.3226, OOD=0.0032) ID Acc=88.83% Adv Det=99.98% OOD Conf=0.8884 | Val Loss=0.6160 ID Acc=79.71% Adv Det=99.98% OOD Conf=0.8776
+[Epoch 022/100] lr=0.08951->0.08853 | Train Loss=0.3145 (ID=0.3128, OOD=0.0034) ID Acc=89.16% Adv Det=99.99% OOD Conf=0.8876 | Val Loss=0.7107 ID Acc=76.74% Adv Det=99.91% OOD Conf=0.8844
+[Epoch 023/100] lr=0.08853->0.08751 | Train Loss=0.3071 (ID=0.3054, OOD=0.0035) ID Acc=89.50% Adv Det=99.98% OOD Conf=0.8878 | Val Loss=0.5616 ID Acc=81.61% Adv Det=99.97% OOD Conf=0.8818
+  -> Saved new best checkpoint (score=0.9079) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 024/100] lr=0.08751->0.08645 | Train Loss=0.3033 (ID=0.3017, OOD=0.0032) ID Acc=89.70% Adv Det=99.99% OOD Conf=0.8879 | Val Loss=0.8709 ID Acc=75.53% Adv Det=98.66% OOD Conf=0.8352
+[Epoch 025/100] lr=0.08645->0.08536 | Train Loss=0.2966 (ID=0.2950, OOD=0.0031) ID Acc=89.77% Adv Det=99.99% OOD Conf=0.8883 | Val Loss=0.4965 ID Acc=83.26% Adv Det=99.97% OOD Conf=0.8919
+  -> Saved new best checkpoint (score=0.9162) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 026/100] lr=0.08536->0.08423 | Train Loss=0.2896 (ID=0.2881, OOD=0.0030) ID Acc=90.09% Adv Det=99.99% OOD Conf=0.8880 | Val Loss=0.9990 ID Acc=74.65% Adv Det=93.86% OOD Conf=0.7615
+[Epoch 027/100] lr=0.08423->0.08307 | Train Loss=0.2812 (ID=0.2796, OOD=0.0033) ID Acc=90.37% Adv Det=99.99% OOD Conf=0.8876 | Val Loss=0.4596 ID Acc=84.23% Adv Det=100.00% OOD Conf=0.8866
+  -> Saved new best checkpoint (score=0.9212) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 028/100] lr=0.08307->0.08187 | Train Loss=0.2719 (ID=0.2704, OOD=0.0031) ID Acc=90.61% Adv Det=99.98% OOD Conf=0.8883 | Val Loss=0.5215 ID Acc=82.88% Adv Det=99.97% OOD Conf=0.8732
+[Epoch 029/100] lr=0.08187->0.08065 | Train Loss=0.2698 (ID=0.2683, OOD=0.0028) ID Acc=90.81% Adv Det=100.00% OOD Conf=0.8880 | Val Loss=0.6700 ID Acc=78.55% Adv Det=99.91% OOD Conf=0.8802
+[Epoch 030/100] lr=0.08065->0.07939 | Train Loss=0.2669 (ID=0.2654, OOD=0.0031) ID Acc=90.83% Adv Det=100.00% OOD Conf=0.8875 | Val Loss=0.5187 ID Acc=82.64% Adv Det=99.95% OOD Conf=0.8814
+[Epoch 031/100] lr=0.07939->0.07810 | Train Loss=0.2618 (ID=0.2602, OOD=0.0031) ID Acc=91.00% Adv Det=99.99% OOD Conf=0.8882 | Val Loss=0.4304 ID Acc=86.61% Adv Det=99.43% OOD Conf=0.8603
+  -> Saved new best checkpoint (score=0.9302) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 032/100] lr=0.07810->0.07679 | Train Loss=0.2529 (ID=0.2515, OOD=0.0028) ID Acc=91.42% Adv Det=99.99% OOD Conf=0.8884 | Val Loss=0.8255 ID Acc=74.96% Adv Det=100.00% OOD Conf=0.8899
+[Epoch 033/100] lr=0.07679->0.07545 | Train Loss=0.2504 (ID=0.2490, OOD=0.0028) ID Acc=91.37% Adv Det=99.99% OOD Conf=0.8882 | Val Loss=0.7332 ID Acc=80.51% Adv Det=93.99% OOD Conf=0.7639
+[Epoch 034/100] lr=0.07545->0.07409 | Train Loss=0.2397 (ID=0.2383, OOD=0.0028) ID Acc=91.82% Adv Det=100.00% OOD Conf=0.8885 | Val Loss=0.5922 ID Acc=81.11% Adv Det=99.94% OOD Conf=0.8855
+[Epoch 035/100] lr=0.07409->0.07270 | Train Loss=0.2349 (ID=0.2334, OOD=0.0029) ID Acc=91.94% Adv Det=99.99% OOD Conf=0.8883 | Val Loss=0.5151 ID Acc=84.04% Adv Det=99.85% OOD Conf=0.8720
+[Epoch 036/100] lr=0.07270->0.07129 | Train Loss=0.2376 (ID=0.2362, OOD=0.0028) ID Acc=91.84% Adv Det=99.99% OOD Conf=0.8885 | Val Loss=0.4883 ID Acc=84.38% Adv Det=99.98% OOD Conf=0.8856
+[Epoch 037/100] lr=0.07129->0.06986 | Train Loss=0.2233 (ID=0.2220, OOD=0.0026) ID Acc=92.42% Adv Det=99.99% OOD Conf=0.8883 | Val Loss=0.4429 ID Acc=85.31% Adv Det=99.95% OOD Conf=0.8853
+[Epoch 038/100] lr=0.06986->0.06841 | Train Loss=0.2134 (ID=0.2121, OOD=0.0026) ID Acc=92.73% Adv Det=100.00% OOD Conf=0.8886 | Val Loss=0.4743 ID Acc=85.00% Adv Det=99.96% OOD Conf=0.8803
+[Epoch 039/100] lr=0.06841->0.06694 | Train Loss=0.2150 (ID=0.2135, OOD=0.0029) ID Acc=92.73% Adv Det=99.99% OOD Conf=0.8881 | Val Loss=0.5984 ID Acc=82.40% Adv Det=99.94% OOD Conf=0.8795
+[Epoch 040/100] lr=0.06694->0.06545 | Train Loss=0.2090 (ID=0.2076, OOD=0.0027) ID Acc=92.93% Adv Det=99.98% OOD Conf=0.8891 | Val Loss=0.5219 ID Acc=83.57% Adv Det=99.99% OOD Conf=0.8899
+[Epoch 041/100] lr=0.06545->0.06395 | Train Loss=0.2027 (ID=0.2014, OOD=0.0025) ID Acc=93.05% Adv Det=99.99% OOD Conf=0.8890 | Val Loss=0.4432 ID Acc=85.51% Adv Det=100.00% OOD Conf=0.8904
+[Epoch 042/100] lr=0.06395->0.06243 | Train Loss=0.1922 (ID=0.1909, OOD=0.0025) ID Acc=93.38% Adv Det=99.99% OOD Conf=0.8889 | Val Loss=0.5176 ID Acc=84.02% Adv Det=99.71% OOD Conf=0.8657
+[Epoch 043/100] lr=0.06243->0.06091 | Train Loss=0.1901 (ID=0.1888, OOD=0.0025) ID Acc=93.46% Adv Det=99.99% OOD Conf=0.8889 | Val Loss=0.6193 ID Acc=82.54% Adv Det=99.99% OOD Conf=0.8875
+[Epoch 044/100] lr=0.06091->0.05937 | Train Loss=0.1866 (ID=0.1855, OOD=0.0023) ID Acc=93.64% Adv Det=99.99% OOD Conf=0.8891 | Val Loss=0.4184 ID Acc=86.48% Adv Det=100.00% OOD Conf=0.8848
+  -> Saved new best checkpoint (score=0.9324) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 045/100] lr=0.05937->0.05782 | Train Loss=0.1804 (ID=0.1792, OOD=0.0023) ID Acc=93.84% Adv Det=100.00% OOD Conf=0.8890 | Val Loss=0.6271 ID Acc=85.78% Adv Det=90.13% OOD Conf=0.7217
+[Epoch 046/100] lr=0.05782->0.05627 | Train Loss=0.1761 (ID=0.1748, OOD=0.0024) ID Acc=94.06% Adv Det=99.99% OOD Conf=0.8891 | Val Loss=0.4322 ID Acc=86.00% Adv Det=99.96% OOD Conf=0.8872
+[Epoch 047/100] lr=0.05627->0.05471 | Train Loss=0.1708 (ID=0.1697, OOD=0.0023) ID Acc=94.15% Adv Det=99.99% OOD Conf=0.8891 | Val Loss=0.4886 ID Acc=84.84% Adv Det=100.00% OOD Conf=0.8926
+[Epoch 048/100] lr=0.05471->0.05314 | Train Loss=0.1646 (ID=0.1634, OOD=0.0024) ID Acc=94.46% Adv Det=100.00% OOD Conf=0.8891 | Val Loss=0.5052 ID Acc=83.97% Adv Det=100.00% OOD Conf=0.8894
+[Epoch 049/100] lr=0.05314->0.05157 | Train Loss=0.1593 (ID=0.1583, OOD=0.0020) ID Acc=94.59% Adv Det=100.00% OOD Conf=0.8898 | Val Loss=0.4710 ID Acc=85.05% Adv Det=100.00% OOD Conf=0.8918
+[Epoch 050/100] lr=0.05157->0.05000 | Train Loss=0.1492 (ID=0.1481, OOD=0.0020) ID Acc=94.90% Adv Det=99.99% OOD Conf=0.8899 | Val Loss=0.4780 ID Acc=84.82% Adv Det=100.00% OOD Conf=0.8859
+[Epoch 051/100] lr=0.05000->0.04843 | Train Loss=0.1455 (ID=0.1444, OOD=0.0021) ID Acc=95.08% Adv Det=99.99% OOD Conf=0.8898 | Val Loss=0.5165 ID Acc=85.02% Adv Det=99.71% OOD Conf=0.8676
+[Epoch 052/100] lr=0.04843->0.04686 | Train Loss=0.1402 (ID=0.1391, OOD=0.0021) ID Acc=95.22% Adv Det=99.99% OOD Conf=0.8897 | Val Loss=0.4686 ID Acc=85.87% Adv Det=99.98% OOD Conf=0.8884
+[Epoch 053/100] lr=0.04686->0.04529 | Train Loss=0.1336 (ID=0.1325, OOD=0.0020) ID Acc=95.36% Adv Det=99.99% OOD Conf=0.8896 | Val Loss=0.4883 ID Acc=86.08% Adv Det=99.12% OOD Conf=0.8628
+[Epoch 054/100] lr=0.04529->0.04373 | Train Loss=0.1295 (ID=0.1285, OOD=0.0019) ID Acc=95.61% Adv Det=99.99% OOD Conf=0.8901 | Val Loss=0.3877 ID Acc=88.00% Adv Det=100.00% OOD Conf=0.8918
+  -> Saved new best checkpoint (score=0.9400) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 055/100] lr=0.04373->0.04218 | Train Loss=0.1254 (ID=0.1244, OOD=0.0019) ID Acc=95.80% Adv Det=99.99% OOD Conf=0.8902 | Val Loss=0.4794 ID Acc=85.29% Adv Det=99.99% OOD Conf=0.8834
+[Epoch 056/100] lr=0.04218->0.04063 | Train Loss=0.1162 (ID=0.1153, OOD=0.0018) ID Acc=96.08% Adv Det=99.99% OOD Conf=0.8900 | Val Loss=0.5918 ID Acc=83.32% Adv Det=100.00% OOD Conf=0.8828
+[Epoch 057/100] lr=0.04063->0.03909 | Train Loss=0.1094 (ID=0.1086, OOD=0.0016) ID Acc=96.43% Adv Det=100.00% OOD Conf=0.8904 | Val Loss=0.5154 ID Acc=85.59% Adv Det=100.00% OOD Conf=0.8900
+[Epoch 058/100] lr=0.03909->0.03757 | Train Loss=0.1089 (ID=0.1080, OOD=0.0018) ID Acc=96.41% Adv Det=99.99% OOD Conf=0.8908 | Val Loss=0.3950 ID Acc=88.04% Adv Det=100.00% OOD Conf=0.8940
+  -> Saved new best checkpoint (score=0.9402) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 059/100] lr=0.03757->0.03605 | Train Loss=0.0993 (ID=0.0985, OOD=0.0015) ID Acc=96.69% Adv Det=99.99% OOD Conf=0.8912 | Val Loss=0.4263 ID Acc=86.96% Adv Det=100.00% OOD Conf=0.8882
+[Epoch 060/100] lr=0.03605->0.03455 | Train Loss=0.0961 (ID=0.0954, OOD=0.0015) ID Acc=96.91% Adv Det=100.00% OOD Conf=0.8908 | Val Loss=0.4548 ID Acc=86.86% Adv Det=99.73% OOD Conf=0.8700
+[Epoch 061/100] lr=0.03455->0.03306 | Train Loss=0.0873 (ID=0.0866, OOD=0.0014) ID Acc=97.16% Adv Det=100.00% OOD Conf=0.8912 | Val Loss=0.3938 ID Acc=87.92% Adv Det=100.00% OOD Conf=0.8906
+[Epoch 062/100] lr=0.03306->0.03159 | Train Loss=0.0853 (ID=0.0845, OOD=0.0015) ID Acc=97.21% Adv Det=99.99% OOD Conf=0.8911 | Val Loss=0.5600 ID Acc=84.26% Adv Det=100.00% OOD Conf=0.8857
+[Epoch 063/100] lr=0.03159->0.03014 | Train Loss=0.0817 (ID=0.0810, OOD=0.0015) ID Acc=97.41% Adv Det=100.00% OOD Conf=0.8913 | Val Loss=0.4416 ID Acc=87.37% Adv Det=100.00% OOD Conf=0.8890
+[Epoch 064/100] lr=0.03014->0.02871 | Train Loss=0.0739 (ID=0.0733, OOD=0.0013) ID Acc=97.63% Adv Det=99.99% OOD Conf=0.8917 | Val Loss=0.3481 ID Acc=89.51% Adv Det=100.00% OOD Conf=0.8927
+  -> Saved new best checkpoint (score=0.9476) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 065/100] lr=0.02871->0.02730 | Train Loss=0.0690 (ID=0.0684, OOD=0.0011) ID Acc=97.85% Adv Det=100.00% OOD Conf=0.8923 | Val Loss=0.3874 ID Acc=88.97% Adv Det=100.00% OOD Conf=0.8953
+[Epoch 066/100] lr=0.02730->0.02591 | Train Loss=0.0627 (ID=0.0622, OOD=0.0011) ID Acc=98.02% Adv Det=100.00% OOD Conf=0.8922 | Val Loss=0.3864 ID Acc=88.81% Adv Det=99.99% OOD Conf=0.8931
+[Epoch 067/100] lr=0.02591->0.02455 | Train Loss=0.0596 (ID=0.0592, OOD=0.0009) ID Acc=98.14% Adv Det=100.00% OOD Conf=0.8925 | Val Loss=0.4697 ID Acc=87.07% Adv Det=100.00% OOD Conf=0.8952
+[Epoch 068/100] lr=0.02455->0.02321 | Train Loss=0.0550 (ID=0.0545, OOD=0.0010) ID Acc=98.28% Adv Det=100.00% OOD Conf=0.8925 | Val Loss=0.5774 ID Acc=85.62% Adv Det=99.99% OOD Conf=0.8913
+[Epoch 069/100] lr=0.02321->0.02190 | Train Loss=0.0496 (ID=0.0492, OOD=0.0008) ID Acc=98.39% Adv Det=100.00% OOD Conf=0.8931 | Val Loss=0.4984 ID Acc=86.72% Adv Det=100.00% OOD Conf=0.8952
+[Epoch 070/100] lr=0.02190->0.02061 | Train Loss=0.0484 (ID=0.0480, OOD=0.0008) ID Acc=98.47% Adv Det=100.00% OOD Conf=0.8932 | Val Loss=0.3969 ID Acc=88.94% Adv Det=100.00% OOD Conf=0.8945
+[Epoch 071/100] lr=0.02061->0.01935 | Train Loss=0.0416 (ID=0.0412, OOD=0.0008) ID Acc=98.75% Adv Det=100.00% OOD Conf=0.8935 | Val Loss=0.4404 ID Acc=88.06% Adv Det=100.00% OOD Conf=0.8915
+[Epoch 072/100] lr=0.01935->0.01813 | Train Loss=0.0381 (ID=0.0378, OOD=0.0007) ID Acc=98.84% Adv Det=100.00% OOD Conf=0.8938 | Val Loss=0.4343 ID Acc=88.62% Adv Det=100.00% OOD Conf=0.8903
+[Epoch 073/100] lr=0.01813->0.01693 | Train Loss=0.0356 (ID=0.0352, OOD=0.0007) ID Acc=98.91% Adv Det=100.00% OOD Conf=0.8940 | Val Loss=0.4596 ID Acc=88.18% Adv Det=99.99% OOD Conf=0.8950
+[Epoch 074/100] lr=0.01693->0.01577 | Train Loss=0.0290 (ID=0.0288, OOD=0.0005) ID Acc=99.19% Adv Det=100.00% OOD Conf=0.8946 | Val Loss=0.4410 ID Acc=88.38% Adv Det=100.00% OOD Conf=0.8936
+[Epoch 075/100] lr=0.01577->0.01464 | Train Loss=0.0258 (ID=0.0255, OOD=0.0005) ID Acc=99.27% Adv Det=100.00% OOD Conf=0.8948 | Val Loss=0.3966 ID Acc=89.77% Adv Det=100.00% OOD Conf=0.8945
+  -> Saved new best checkpoint (score=0.9488) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 076/100] lr=0.01464->0.01355 | Train Loss=0.0218 (ID=0.0216, OOD=0.0004) ID Acc=99.36% Adv Det=100.00% OOD Conf=0.8950 | Val Loss=0.4342 ID Acc=89.30% Adv Det=100.00% OOD Conf=0.8952
+[Epoch 077/100] lr=0.01355->0.01249 | Train Loss=0.0201 (ID=0.0199, OOD=0.0004) ID Acc=99.42% Adv Det=100.00% OOD Conf=0.8956 | Val Loss=0.3952 ID Acc=90.36% Adv Det=100.00% OOD Conf=0.8955
+  -> Saved new best checkpoint (score=0.9518) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 078/100] lr=0.01249->0.01147 | Train Loss=0.0171 (ID=0.0170, OOD=0.0003) ID Acc=99.54% Adv Det=100.00% OOD Conf=0.8956 | Val Loss=0.3524 ID Acc=90.77% Adv Det=100.00% OOD Conf=0.8949
+  -> Saved new best checkpoint (score=0.9538) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 079/100] lr=0.01147->0.01049 | Train Loss=0.0124 (ID=0.0122, OOD=0.0003) ID Acc=99.68% Adv Det=100.00% OOD Conf=0.8961 | Val Loss=0.4004 ID Acc=90.54% Adv Det=100.00% OOD Conf=0.8971
+[Epoch 080/100] lr=0.01049->0.00955 | Train Loss=0.0092 (ID=0.0090, OOD=0.0002) ID Acc=99.79% Adv Det=100.00% OOD Conf=0.8967 | Val Loss=0.3743 ID Acc=90.95% Adv Det=100.00% OOD Conf=0.8970
+  -> Saved new best checkpoint (score=0.9547) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 081/100] lr=0.00955->0.00865 | Train Loss=0.0060 (ID=0.0059, OOD=0.0001) ID Acc=99.87% Adv Det=100.00% OOD Conf=0.8971 | Val Loss=0.3963 ID Acc=91.02% Adv Det=100.00% OOD Conf=0.8968
+  -> Saved new best checkpoint (score=0.9551) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 082/100] lr=0.00865->0.00778 | Train Loss=0.0049 (ID=0.0048, OOD=0.0001) ID Acc=99.89% Adv Det=100.00% OOD Conf=0.8973 | Val Loss=0.3709 ID Acc=91.22% Adv Det=100.00% OOD Conf=0.8975
+  -> Saved new best checkpoint (score=0.9561) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 083/100] lr=0.00778->0.00696 | Train Loss=0.0033 (ID=0.0032, OOD=0.0001) ID Acc=99.94% Adv Det=100.00% OOD Conf=0.8977 | Val Loss=0.3450 ID Acc=91.84% Adv Det=100.00% OOD Conf=0.8976
+  -> Saved new best checkpoint (score=0.9592) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 084/100] lr=0.00696->0.00618 | Train Loss=0.0022 (ID=0.0021, OOD=0.0001) ID Acc=99.98% Adv Det=100.00% OOD Conf=0.8979 | Val Loss=0.3421 ID Acc=92.02% Adv Det=100.00% OOD Conf=0.8983
+  -> Saved new best checkpoint (score=0.9601) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 085/100] lr=0.00618->0.00545 | Train Loss=0.0016 (ID=0.0016, OOD=0.0001) ID Acc=99.99% Adv Det=100.00% OOD Conf=0.8982 | Val Loss=0.3492 ID Acc=91.87% Adv Det=100.00% OOD Conf=0.8981
+[Epoch 086/100] lr=0.00545->0.00476 | Train Loss=0.0012 (ID=0.0012, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8983 | Val Loss=0.3477 ID Acc=92.21% Adv Det=100.00% OOD Conf=0.8985
+  -> Saved new best checkpoint (score=0.9610) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 087/100] lr=0.00476->0.00411 | Train Loss=0.0010 (ID=0.0010, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8985 | Val Loss=0.3446 ID Acc=92.19% Adv Det=100.00% OOD Conf=0.8985
+[Epoch 088/100] lr=0.00411->0.00351 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8986 | Val Loss=0.3426 ID Acc=92.17% Adv Det=100.00% OOD Conf=0.8987
+[Epoch 089/100] lr=0.00351->0.00296 | Train Loss=0.0010 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8987 | Val Loss=0.3439 ID Acc=92.16% Adv Det=100.00% OOD Conf=0.8987
+[Epoch 090/100] lr=0.00296->0.00245 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8987 | Val Loss=0.3434 ID Acc=92.25% Adv Det=100.00% OOD Conf=0.8988
+  -> Saved new best checkpoint (score=0.9612) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 091/100] lr=0.00245->0.00199 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8987 | Val Loss=0.3438 ID Acc=92.30% Adv Det=100.00% OOD Conf=0.8988
+  -> Saved new best checkpoint (score=0.9615) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 092/100] lr=0.00199->0.00157 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8987 | Val Loss=0.3447 ID Acc=92.19% Adv Det=100.00% OOD Conf=0.8988
+[Epoch 093/100] lr=0.00157->0.00120 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8987 | Val Loss=0.3405 ID Acc=92.26% Adv Det=100.00% OOD Conf=0.8988
+[Epoch 094/100] lr=0.00120->0.00089 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3401 ID Acc=92.34% Adv Det=100.00% OOD Conf=0.8988
+  -> Saved new best checkpoint (score=0.9617) to './pre_trained_adv/densenet_cifar10_max_entropy_fgsm_best.pth'
+[Epoch 095/100] lr=0.00089->0.00062 | Train Loss=0.0009 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3414 ID Acc=92.20% Adv Det=100.00% OOD Conf=0.8988
+[Epoch 096/100] lr=0.00062->0.00039 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3451 ID Acc=92.30% Adv Det=100.00% OOD Conf=0.8989
+[Epoch 097/100] lr=0.00039->0.00022 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3433 ID Acc=92.29% Adv Det=100.00% OOD Conf=0.8988
+[Epoch 098/100] lr=0.00022->0.00010 | Train Loss=0.0010 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3446 ID Acc=92.33% Adv Det=100.00% OOD Conf=0.8989
+[Epoch 099/100] lr=0.00010->0.00002 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3420 ID Acc=92.21% Adv Det=100.00% OOD Conf=0.8989
+[Epoch 100/100] lr=0.00002->0.00000 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3441 ID Acc=92.19% Adv Det=100.00% OOD Conf=0.8989
+--- [3.4] Eval: max_entropy + fgsm ---
+### adv_max_entropy_fgsm_densenet_cifar10 (`densenet` on `cifar10`, mode=`max_entropy`, ID Acc=92.34%)
+
+| OOD Dataset | Score Method | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- |
+| svhn | msp | 62.72% | 94.60% | 89.04% | 91.25% | 97.17% |
+| svhn | msp_temp | 81.15% | 96.44% | 90.39% | 92.79% | 98.36% |
+| svhn | energy | 86.96% | 97.28% | 91.66% | 93.60% | 98.85% |
+| tin | msp | 83.28% | 97.43% | 90.80% | 97.44% | 97.57% |
+| tin | msp_temp | 90.05% | 98.26% | 92.69% | 98.13% | 98.43% |
+| tin | energy | 93.32% | 98.71% | 94.21% | 98.53% | 98.88% |
+| lsun | msp | 85.01% | 97.82% | 91.66% | 97.94% | 97.88% |
+| lsun | msp_temp | 91.94% | 98.63% | 93.53% | 98.60% | 98.73% |
+| lsun | energy | 94.56% | 99.01% | 94.84% | 98.94% | 99.12% |
+| gaussian | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | msp_temp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp_temp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| AVERAGE | msp | 86.20% | 97.97% | 94.30% | 97.32% | 98.52% |
+| AVERAGE | msp_temp | 92.63% | 98.67% | 95.32% | 97.91% | 99.10% |
+| AVERAGE | energy | 94.97% | 99.00% | 96.14% | 98.21% | 99.37% |
+
+### Side-by-Side OOD Detection Comparison
+
+| Model / Run | OOD Dataset | Score Method | ID Acc | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | energy | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | gaussian | msp | 94.09% | 85.40% | 97.36% | 95.21% | 99.74% | 67.13% |
+| baseline_odin_densenet_cifar10 | gaussian | odin | 94.09% | 100.00% | 99.77% | 99.52% | 99.98% | 92.74% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | energy | 92.64% | 66.14% | 94.29% | 87.42% | 94.95% | 93.51% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | msp | 92.64% | 46.03% | 92.08% | 86.29% | 93.65% | 89.84% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | one_minus_ood | 92.64% | 73.98% | 95.68% | 89.13% | 95.81% | 95.52% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | energy | 92.34% | 94.56% | 99.01% | 94.84% | 98.94% | 99.12% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp | 92.34% | 85.01% | 97.82% | 91.66% | 97.94% | 97.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp_temp | 92.34% | 91.94% | 98.63% | 93.53% | 98.60% | 98.73% |
+| baseline_odin_densenet_cifar10 | lsun | msp | 94.09% | 69.82% | 95.91% | 90.84% | 96.88% | 94.56% |
+| baseline_odin_densenet_cifar10 | lsun | odin | 94.09% | 96.42% | 99.04% | 95.71% | 99.18% | 98.59% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | energy | 92.64% | 83.03% | 96.92% | 90.57% | 93.68% | 98.69% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | msp | 92.64% | 65.13% | 95.00% | 89.19% | 91.81% | 97.54% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | one_minus_ood | 92.64% | 80.98% | 96.03% | 89.78% | 89.90% | 98.38% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | energy | 92.34% | 86.96% | 97.28% | 91.66% | 93.60% | 98.85% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp | 92.34% | 62.72% | 94.60% | 89.04% | 91.25% | 97.17% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp_temp | 92.34% | 81.15% | 96.44% | 90.39% | 92.79% | 98.36% |
+| baseline_odin_densenet_cifar10 | svhn | msp | 94.09% | 32.95% | 87.81% | 81.08% | 81.28% | 92.92% |
+| baseline_odin_densenet_cifar10 | svhn | odin | 94.09% | 30.65% | 83.04% | 75.25% | 71.80% | 91.11% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | energy | 92.64% | 50.90% | 90.85% | 83.39% | 92.14% | 89.53% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | msp | 92.64% | 35.35% | 88.95% | 82.59% | 91.15% | 86.01% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | one_minus_ood | 92.64% | 59.45% | 92.98% | 86.25% | 93.13% | 92.54% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | energy | 92.34% | 93.32% | 98.71% | 94.21% | 98.53% | 98.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp | 92.34% | 83.28% | 97.43% | 90.80% | 97.44% | 97.57% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp_temp | 92.34% | 90.05% | 98.26% | 92.69% | 98.13% | 98.43% |
+| baseline_odin_densenet_cifar10 | tin | msp | 94.09% | 61.32% | 94.66% | 89.06% | 95.83% | 92.98% |
+| baseline_odin_densenet_cifar10 | tin | odin | 94.09% | 92.41% | 98.33% | 94.04% | 98.48% | 97.91% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | energy | 92.64% | 100.00% | 100.00% | 99.98% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | uniform | msp | 94.09% | 55.50% | 95.12% | 93.11% | 99.53% | 48.83% |
+| baseline_odin_densenet_cifar10 | uniform | odin | 94.09% | 100.00% | 99.53% | 98.82% | 99.96% | 88.47% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | energy | 92.64% | 80.01% | 96.41% | 92.27% | 96.15% | 96.34% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | msp | 92.64% | 69.30% | 95.21% | 91.61% | 95.32% | 94.68% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | one_minus_ood | 92.64% | 82.88% | 96.94% | 93.03% | 95.77% | 97.29% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | energy | 92.34% | 94.97% | 99.00% | 96.14% | 98.21% | 99.37% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp | 92.34% | 86.20% | 97.97% | 94.30% | 97.32% | 98.52% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp_temp | 92.34% | 92.63% | 98.67% | 95.32% | 97.91% | 99.10% |
+| baseline_odin_densenet_cifar10 | AVERAGE | msp | 94.09% | 61.00% | 94.17% | 89.86% | 94.65% | 79.28% |
+| baseline_odin_densenet_cifar10 | AVERAGE | odin | 94.09% | 83.90% | 95.94% | 92.67% | 93.88% | 93.77% |
+
+Saved reports: {'json': './output/experiments/adv_ood/adv_max_entropy_fgsm_densenet_cifar10.json', 'csv': './output/experiments/adv_ood/adv_max_entropy_fgsm_densenet_cifar10.csv', 'md': './output/experiments/adv_ood/adv_max_entropy_fgsm_densenet_cifar10.md', 'comparison_md': './output/experiments/adv_ood/adv_max_entropy_fgsm_densenet_cifar10_comparison.md'}
+
+============================================================
+[Stage 4] Adversarial OOD Training (PGD-7, 100 epochs, lr=0.1) + Final Comparison
+============================================================
+--- [4.1] Train: k_plus_1 + pgd ---
+Config: dataset=cifar10 (K=10) | net=densenet | mode=k_plus_1 | attack=pgd (eps=0.0314, steps=7) | lambda_ood=0.5 | device=cuda:0 | epochs=100
+[Epoch 001/100] lr=0.10000->0.09998 | Train Loss=1.7438 (ID=1.5908, OOD=0.3060) ID Acc=40.30% Adv Det=94.40% OOD Conf=0.8335 | Val Loss=1.3164 ID Acc=54.82% Adv Det=99.86% OOD Conf=0.9982
+  -> Saved new best checkpoint (score=0.7734) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 002/100] lr=0.09998->0.09990 | Train Loss=1.0077 (ID=1.0028, OOD=0.0098) ID Acc=64.31% Adv Det=99.64% OOD Conf=0.9954 | Val Loss=1.4475 ID Acc=53.01% Adv Det=99.84% OOD Conf=0.9983
+[Epoch 003/100] lr=0.09990->0.09978 | Train Loss=0.7989 (ID=0.7954, OOD=0.0071) ID Acc=71.82% Adv Det=99.74% OOD Conf=0.9966 | Val Loss=1.1444 ID Acc=60.15% Adv Det=99.53% OOD Conf=0.9948
+  -> Saved new best checkpoint (score=0.7984) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 004/100] lr=0.09978->0.09961 | Train Loss=0.6649 (ID=0.6608, OOD=0.0080) ID Acc=76.80% Adv Det=99.74% OOD Conf=0.9967 | Val Loss=0.9428 ID Acc=68.49% Adv Det=99.93% OOD Conf=0.9989
+  -> Saved new best checkpoint (score=0.8421) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 005/100] lr=0.09961->0.09938 | Train Loss=0.5753 (ID=0.5721, OOD=0.0064) ID Acc=80.10% Adv Det=99.79% OOD Conf=0.9970 | Val Loss=0.9511 ID Acc=68.42% Adv Det=99.90% OOD Conf=0.9985
+[Epoch 006/100] lr=0.09938->0.09911 | Train Loss=0.5136 (ID=0.5105, OOD=0.0061) ID Acc=82.39% Adv Det=99.81% OOD Conf=0.9973 | Val Loss=0.6988 ID Acc=76.66% Adv Det=99.31% OOD Conf=0.9913
+  -> Saved new best checkpoint (score=0.8799) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 007/100] lr=0.09911->0.09880 | Train Loss=0.4722 (ID=0.4690, OOD=0.0063) ID Acc=83.69% Adv Det=99.81% OOD Conf=0.9971 | Val Loss=0.7644 ID Acc=73.81% Adv Det=99.69% OOD Conf=0.9907
+[Epoch 008/100] lr=0.09880->0.09843 | Train Loss=0.4520 (ID=0.4494, OOD=0.0053) ID Acc=84.55% Adv Det=99.85% OOD Conf=0.9973 | Val Loss=0.7415 ID Acc=76.55% Adv Det=98.13% OOD Conf=0.9747
+[Epoch 009/100] lr=0.09843->0.09801 | Train Loss=0.4246 (ID=0.4218, OOD=0.0055) ID Acc=85.49% Adv Det=99.85% OOD Conf=0.9975 | Val Loss=0.8312 ID Acc=74.40% Adv Det=97.06% OOD Conf=0.9573
+[Epoch 010/100] lr=0.09801->0.09755 | Train Loss=0.4119 (ID=0.4086, OOD=0.0065) ID Acc=85.97% Adv Det=99.81% OOD Conf=0.9973 | Val Loss=1.3537 ID Acc=64.58% Adv Det=98.75% OOD Conf=0.9880
+[Epoch 011/100] lr=0.09755->0.09704 | Train Loss=0.4031 (ID=0.4003, OOD=0.0055) ID Acc=86.27% Adv Det=99.82% OOD Conf=0.9975 | Val Loss=0.6397 ID Acc=78.84% Adv Det=100.00% OOD Conf=0.9998
+  -> Saved new best checkpoint (score=0.8942) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 012/100] lr=0.09704->0.09649 | Train Loss=0.3867 (ID=0.3845, OOD=0.0044) ID Acc=86.80% Adv Det=99.86% OOD Conf=0.9977 | Val Loss=0.6611 ID Acc=77.73% Adv Det=100.00% OOD Conf=0.9991
+[Epoch 013/100] lr=0.09649->0.09589 | Train Loss=0.3892 (ID=0.3862, OOD=0.0060) ID Acc=86.81% Adv Det=99.82% OOD Conf=0.9974 | Val Loss=1.1508 ID Acc=67.52% Adv Det=96.52% OOD Conf=0.9591
+[Epoch 014/100] lr=0.09589->0.09524 | Train Loss=0.3778 (ID=0.3755, OOD=0.0046) ID Acc=87.20% Adv Det=99.86% OOD Conf=0.9978 | Val Loss=0.8811 ID Acc=72.70% Adv Det=99.98% OOD Conf=0.9995
+[Epoch 015/100] lr=0.09524->0.09455 | Train Loss=0.3715 (ID=0.3687, OOD=0.0057) ID Acc=87.37% Adv Det=99.85% OOD Conf=0.9977 | Val Loss=0.9513 ID Acc=69.94% Adv Det=99.97% OOD Conf=0.9991
+[Epoch 016/100] lr=0.09455->0.09382 | Train Loss=0.3595 (ID=0.3570, OOD=0.0050) ID Acc=87.86% Adv Det=99.86% OOD Conf=0.9980 | Val Loss=0.8490 ID Acc=72.18% Adv Det=99.98% OOD Conf=0.9992
+[Epoch 017/100] lr=0.09382->0.09304 | Train Loss=0.3624 (ID=0.3600, OOD=0.0048) ID Acc=87.70% Adv Det=99.87% OOD Conf=0.9980 | Val Loss=0.8496 ID Acc=72.23% Adv Det=99.97% OOD Conf=0.9989
+[Epoch 018/100] lr=0.09304->0.09222 | Train Loss=0.3632 (ID=0.3594, OOD=0.0075) ID Acc=87.57% Adv Det=99.81% OOD Conf=0.9973 | Val Loss=0.5534 ID Acc=82.45% Adv Det=98.02% OOD Conf=0.9806
+  -> Saved new best checkpoint (score=0.9023) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 019/100] lr=0.09222->0.09135 | Train Loss=0.3422 (ID=0.3404, OOD=0.0037) ID Acc=88.23% Adv Det=99.89% OOD Conf=0.9983 | Val Loss=0.9444 ID Acc=70.22% Adv Det=99.93% OOD Conf=0.9946
+[Epoch 020/100] lr=0.09135->0.09045 | Train Loss=0.3377 (ID=0.3361, OOD=0.0033) ID Acc=88.34% Adv Det=99.91% OOD Conf=0.9982 | Val Loss=0.5557 ID Acc=82.26% Adv Det=99.54% OOD Conf=0.9937
+  -> Saved new best checkpoint (score=0.9090) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 021/100] lr=0.09045->0.08951 | Train Loss=0.3312 (ID=0.3292, OOD=0.0040) ID Acc=88.62% Adv Det=99.89% OOD Conf=0.9981 | Val Loss=0.5021 ID Acc=83.19% Adv Det=99.32% OOD Conf=0.9909
+  -> Saved new best checkpoint (score=0.9125) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 022/100] lr=0.08951->0.08853 | Train Loss=0.3174 (ID=0.3154, OOD=0.0039) ID Acc=89.18% Adv Det=99.91% OOD Conf=0.9983 | Val Loss=0.6684 ID Acc=79.02% Adv Det=99.06% OOD Conf=0.9828
+[Epoch 023/100] lr=0.08853->0.08751 | Train Loss=0.3086 (ID=0.3073, OOD=0.0026) ID Acc=89.49% Adv Det=99.94% OOD Conf=0.9985 | Val Loss=0.8178 ID Acc=74.88% Adv Det=99.57% OOD Conf=0.9952
+[Epoch 024/100] lr=0.08751->0.08645 | Train Loss=0.3068 (ID=0.3051, OOD=0.0035) ID Acc=89.46% Adv Det=99.90% OOD Conf=0.9982 | Val Loss=0.6049 ID Acc=80.64% Adv Det=99.89% OOD Conf=0.9976
+[Epoch 025/100] lr=0.08645->0.08536 | Train Loss=0.3033 (ID=0.3020, OOD=0.0026) ID Acc=89.71% Adv Det=99.94% OOD Conf=0.9985 | Val Loss=0.9261 ID Acc=71.99% Adv Det=99.99% OOD Conf=0.9982
+[Epoch 026/100] lr=0.08536->0.08423 | Train Loss=0.2972 (ID=0.2957, OOD=0.0029) ID Acc=89.82% Adv Det=99.91% OOD Conf=0.9982 | Val Loss=0.6113 ID Acc=79.79% Adv Det=100.00% OOD Conf=0.9995
+[Epoch 027/100] lr=0.08423->0.08307 | Train Loss=0.2944 (ID=0.2931, OOD=0.0025) ID Acc=89.88% Adv Det=99.94% OOD Conf=0.9986 | Val Loss=1.7789 ID Acc=59.92% Adv Det=97.09% OOD Conf=0.9586
+[Epoch 028/100] lr=0.08307->0.08187 | Train Loss=0.2834 (ID=0.2821, OOD=0.0025) ID Acc=90.34% Adv Det=99.93% OOD Conf=0.9984 | Val Loss=1.3113 ID Acc=66.08% Adv Det=99.63% OOD Conf=0.9915
+[Epoch 029/100] lr=0.08187->0.08065 | Train Loss=0.2748 (ID=0.2733, OOD=0.0030) ID Acc=90.69% Adv Det=99.93% OOD Conf=0.9983 | Val Loss=0.6446 ID Acc=80.57% Adv Det=99.85% OOD Conf=0.9946
+[Epoch 030/100] lr=0.08065->0.07939 | Train Loss=0.2718 (ID=0.2704, OOD=0.0027) ID Acc=90.68% Adv Det=99.93% OOD Conf=0.9985 | Val Loss=0.5828 ID Acc=81.01% Adv Det=99.99% OOD Conf=0.9991
+[Epoch 031/100] lr=0.07939->0.07810 | Train Loss=0.2738 (ID=0.2725, OOD=0.0025) ID Acc=90.65% Adv Det=99.94% OOD Conf=0.9985 | Val Loss=0.8015 ID Acc=75.72% Adv Det=99.84% OOD Conf=0.9944
+[Epoch 032/100] lr=0.07810->0.07679 | Train Loss=0.2634 (ID=0.2621, OOD=0.0025) ID Acc=90.90% Adv Det=99.94% OOD Conf=0.9985 | Val Loss=0.7906 ID Acc=74.81% Adv Det=99.99% OOD Conf=0.9990
+[Epoch 033/100] lr=0.07679->0.07545 | Train Loss=0.2523 (ID=0.2511, OOD=0.0025) ID Acc=91.32% Adv Det=99.95% OOD Conf=0.9985 | Val Loss=0.7597 ID Acc=77.25% Adv Det=99.61% OOD Conf=0.9929
+[Epoch 034/100] lr=0.07545->0.07409 | Train Loss=0.2514 (ID=0.2502, OOD=0.0024) ID Acc=91.43% Adv Det=99.94% OOD Conf=0.9984 | Val Loss=0.6667 ID Acc=78.75% Adv Det=99.99% OOD Conf=0.9991
+[Epoch 035/100] lr=0.07409->0.07270 | Train Loss=0.2430 (ID=0.2418, OOD=0.0024) ID Acc=91.75% Adv Det=99.95% OOD Conf=0.9986 | Val Loss=0.7670 ID Acc=76.00% Adv Det=100.00% OOD Conf=0.9981
+[Epoch 036/100] lr=0.07270->0.07129 | Train Loss=0.2371 (ID=0.2357, OOD=0.0027) ID Acc=91.80% Adv Det=99.95% OOD Conf=0.9984 | Val Loss=0.7247 ID Acc=77.33% Adv Det=100.00% OOD Conf=0.9985
+[Epoch 037/100] lr=0.07129->0.06986 | Train Loss=0.2387 (ID=0.2375, OOD=0.0024) ID Acc=91.76% Adv Det=99.95% OOD Conf=0.9984 | Val Loss=0.6386 ID Acc=80.52% Adv Det=99.97% OOD Conf=0.9975
+[Epoch 038/100] lr=0.06986->0.06841 | Train Loss=0.2288 (ID=0.2279, OOD=0.0018) ID Acc=92.26% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.6711 ID Acc=79.97% Adv Det=100.00% OOD Conf=0.9998
+[Epoch 039/100] lr=0.06841->0.06694 | Train Loss=0.2208 (ID=0.2198, OOD=0.0020) ID Acc=92.47% Adv Det=99.95% OOD Conf=0.9987 | Val Loss=0.4985 ID Acc=83.81% Adv Det=100.00% OOD Conf=0.9975
+  -> Saved new best checkpoint (score=0.9190) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 040/100] lr=0.06694->0.06545 | Train Loss=0.2161 (ID=0.2148, OOD=0.0024) ID Acc=92.58% Adv Det=99.95% OOD Conf=0.9984 | Val Loss=0.9540 ID Acc=75.06% Adv Det=99.04% OOD Conf=0.9835
+[Epoch 041/100] lr=0.06545->0.06395 | Train Loss=0.2139 (ID=0.2131, OOD=0.0015) ID Acc=92.66% Adv Det=99.98% OOD Conf=0.9987 | Val Loss=0.5954 ID Acc=81.94% Adv Det=99.03% OOD Conf=0.9886
+[Epoch 042/100] lr=0.06395->0.06243 | Train Loss=0.2018 (ID=0.2008, OOD=0.0020) ID Acc=93.26% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.6787 ID Acc=80.82% Adv Det=97.90% OOD Conf=0.9752
+[Epoch 043/100] lr=0.06243->0.06091 | Train Loss=0.2007 (ID=0.1997, OOD=0.0020) ID Acc=93.13% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.7652 ID Acc=78.80% Adv Det=99.99% OOD Conf=0.9991
+[Epoch 044/100] lr=0.06091->0.05937 | Train Loss=0.1913 (ID=0.1904, OOD=0.0019) ID Acc=93.51% Adv Det=99.97% OOD Conf=0.9986 | Val Loss=0.6306 ID Acc=81.51% Adv Det=98.63% OOD Conf=0.9772
+[Epoch 045/100] lr=0.05937->0.05782 | Train Loss=0.1890 (ID=0.1881, OOD=0.0017) ID Acc=93.56% Adv Det=99.98% OOD Conf=0.9986 | Val Loss=0.6020 ID Acc=82.26% Adv Det=99.95% OOD Conf=0.9966
+[Epoch 046/100] lr=0.05782->0.05627 | Train Loss=0.1827 (ID=0.1815, OOD=0.0023) ID Acc=93.77% Adv Det=99.96% OOD Conf=0.9984 | Val Loss=0.4665 ID Acc=85.55% Adv Det=100.00% OOD Conf=0.9985
+  -> Saved new best checkpoint (score=0.9278) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 047/100] lr=0.05627->0.05471 | Train Loss=0.1806 (ID=0.1796, OOD=0.0020) ID Acc=93.83% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.4831 ID Acc=84.81% Adv Det=100.00% OOD Conf=0.9995
+[Epoch 048/100] lr=0.05471->0.05314 | Train Loss=0.1717 (ID=0.1707, OOD=0.0021) ID Acc=94.21% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.6262 ID Acc=81.19% Adv Det=99.73% OOD Conf=0.9936
+[Epoch 049/100] lr=0.05314->0.05157 | Train Loss=0.1699 (ID=0.1690, OOD=0.0018) ID Acc=94.22% Adv Det=99.97% OOD Conf=0.9986 | Val Loss=0.4643 ID Acc=85.41% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 050/100] lr=0.05157->0.05000 | Train Loss=0.1601 (ID=0.1592, OOD=0.0017) ID Acc=94.57% Adv Det=99.97% OOD Conf=0.9985 | Val Loss=0.7432 ID Acc=84.94% Adv Det=93.21% OOD Conf=0.9255
+[Epoch 051/100] lr=0.05000->0.04843 | Train Loss=0.1583 (ID=0.1572, OOD=0.0021) ID Acc=94.57% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.6800 ID Acc=80.51% Adv Det=99.91% OOD Conf=0.9963
+[Epoch 052/100] lr=0.04843->0.04686 | Train Loss=0.1479 (ID=0.1471, OOD=0.0014) ID Acc=94.91% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.7005 ID Acc=80.48% Adv Det=98.84% OOD Conf=0.9855
+[Epoch 053/100] lr=0.04686->0.04529 | Train Loss=0.1469 (ID=0.1460, OOD=0.0019) ID Acc=95.04% Adv Det=99.98% OOD Conf=0.9984 | Val Loss=0.5105 ID Acc=84.63% Adv Det=100.00% OOD Conf=0.9989
+[Epoch 054/100] lr=0.04529->0.04373 | Train Loss=0.1411 (ID=0.1403, OOD=0.0015) ID Acc=95.21% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.5439 ID Acc=83.46% Adv Det=100.00% OOD Conf=0.9990
+[Epoch 055/100] lr=0.04373->0.04218 | Train Loss=0.1350 (ID=0.1340, OOD=0.0020) ID Acc=95.40% Adv Det=99.98% OOD Conf=0.9985 | Val Loss=0.5080 ID Acc=85.02% Adv Det=99.84% OOD Conf=0.9933
+[Epoch 056/100] lr=0.04218->0.04063 | Train Loss=0.1241 (ID=0.1234, OOD=0.0015) ID Acc=95.81% Adv Det=99.99% OOD Conf=0.9986 | Val Loss=0.4016 ID Acc=87.68% Adv Det=100.00% OOD Conf=0.9980
+  -> Saved new best checkpoint (score=0.9384) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 057/100] lr=0.04063->0.03909 | Train Loss=0.1208 (ID=0.1199, OOD=0.0018) ID Acc=95.97% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.6759 ID Acc=80.38% Adv Det=100.00% OOD Conf=0.9987
+[Epoch 058/100] lr=0.03909->0.03757 | Train Loss=0.1135 (ID=0.1127, OOD=0.0016) ID Acc=96.18% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.5177 ID Acc=84.98% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 059/100] lr=0.03757->0.03605 | Train Loss=0.1110 (ID=0.1101, OOD=0.0018) ID Acc=96.30% Adv Det=99.98% OOD Conf=0.9984 | Val Loss=0.3871 ID Acc=88.06% Adv Det=100.00% OOD Conf=0.9986
+  -> Saved new best checkpoint (score=0.9403) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 060/100] lr=0.03605->0.03455 | Train Loss=0.1020 (ID=0.1011, OOD=0.0019) ID Acc=96.65% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.4664 ID Acc=86.22% Adv Det=100.00% OOD Conf=0.9978
+[Epoch 061/100] lr=0.03455->0.03306 | Train Loss=0.0973 (ID=0.0963, OOD=0.0020) ID Acc=96.81% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.5427 ID Acc=85.00% Adv Det=99.99% OOD Conf=0.9988
+[Epoch 062/100] lr=0.03306->0.03159 | Train Loss=0.0912 (ID=0.0901, OOD=0.0022) ID Acc=96.91% Adv Det=99.98% OOD Conf=0.9984 | Val Loss=0.5373 ID Acc=85.28% Adv Det=99.95% OOD Conf=0.9987
+[Epoch 063/100] lr=0.03159->0.03014 | Train Loss=0.0876 (ID=0.0866, OOD=0.0019) ID Acc=97.13% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.7704 ID Acc=81.11% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 064/100] lr=0.03014->0.02871 | Train Loss=0.0826 (ID=0.0818, OOD=0.0017) ID Acc=97.34% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.7009 ID Acc=81.66% Adv Det=99.94% OOD Conf=0.9970
+[Epoch 065/100] lr=0.02871->0.02730 | Train Loss=0.0727 (ID=0.0718, OOD=0.0017) ID Acc=97.67% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.3689 ID Acc=88.69% Adv Det=100.00% OOD Conf=0.9985
+  -> Saved new best checkpoint (score=0.9435) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 066/100] lr=0.02730->0.02591 | Train Loss=0.0712 (ID=0.0703, OOD=0.0017) ID Acc=97.63% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.6623 ID Acc=83.76% Adv Det=99.99% OOD Conf=0.9985
+[Epoch 067/100] lr=0.02591->0.02455 | Train Loss=0.0659 (ID=0.0649, OOD=0.0021) ID Acc=97.86% Adv Det=99.98% OOD Conf=0.9984 | Val Loss=0.4482 ID Acc=87.87% Adv Det=99.84% OOD Conf=0.9953
+[Epoch 068/100] lr=0.02455->0.02321 | Train Loss=0.0616 (ID=0.0609, OOD=0.0015) ID Acc=98.00% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.4322 ID Acc=88.06% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 069/100] lr=0.02321->0.02190 | Train Loss=0.0550 (ID=0.0542, OOD=0.0016) ID Acc=98.35% Adv Det=99.99% OOD Conf=0.9984 | Val Loss=0.5874 ID Acc=84.03% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 070/100] lr=0.02190->0.02061 | Train Loss=0.0531 (ID=0.0523, OOD=0.0016) ID Acc=98.34% Adv Det=100.00% OOD Conf=0.9984 | Val Loss=0.5066 ID Acc=86.63% Adv Det=99.98% OOD Conf=0.9984
+[Epoch 071/100] lr=0.02061->0.01935 | Train Loss=0.0441 (ID=0.0432, OOD=0.0017) ID Acc=98.66% Adv Det=100.00% OOD Conf=0.9985 | Val Loss=0.5208 ID Acc=86.99% Adv Det=100.00% OOD Conf=0.9987
+[Epoch 072/100] lr=0.01935->0.01813 | Train Loss=0.0403 (ID=0.0392, OOD=0.0021) ID Acc=98.79% Adv Det=99.99% OOD Conf=0.9985 | Val Loss=0.5121 ID Acc=86.68% Adv Det=100.00% OOD Conf=0.9985
+[Epoch 073/100] lr=0.01813->0.01693 | Train Loss=0.0377 (ID=0.0370, OOD=0.0015) ID Acc=98.85% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.3985 ID Acc=89.36% Adv Det=99.99% OOD Conf=0.9985
+  -> Saved new best checkpoint (score=0.9467) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 074/100] lr=0.01693->0.01577 | Train Loss=0.0313 (ID=0.0305, OOD=0.0015) ID Acc=99.12% Adv Det=100.00% OOD Conf=0.9986 | Val Loss=0.3720 ID Acc=90.25% Adv Det=100.00% OOD Conf=0.9988
+  -> Saved new best checkpoint (score=0.9512) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 075/100] lr=0.01577->0.01464 | Train Loss=0.0276 (ID=0.0269, OOD=0.0015) ID Acc=99.19% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.4428 ID Acc=88.88% Adv Det=100.00% OOD Conf=0.9988
+[Epoch 076/100] lr=0.01464->0.01355 | Train Loss=0.0261 (ID=0.0255, OOD=0.0013) ID Acc=99.25% Adv Det=100.00% OOD Conf=0.9987 | Val Loss=0.4758 ID Acc=88.84% Adv Det=100.00% OOD Conf=0.9986
+[Epoch 077/100] lr=0.01355->0.01249 | Train Loss=0.0207 (ID=0.0201, OOD=0.0012) ID Acc=99.44% Adv Det=100.00% OOD Conf=0.9988 | Val Loss=0.3821 ID Acc=90.42% Adv Det=100.00% OOD Conf=0.9988
+  -> Saved new best checkpoint (score=0.9521) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 078/100] lr=0.01249->0.01147 | Train Loss=0.0164 (ID=0.0158, OOD=0.0012) ID Acc=99.57% Adv Det=100.00% OOD Conf=0.9988 | Val Loss=0.3844 ID Acc=90.44% Adv Det=99.98% OOD Conf=0.9986
+[Epoch 079/100] lr=0.01147->0.01049 | Train Loss=0.0151 (ID=0.0145, OOD=0.0011) ID Acc=99.61% Adv Det=100.00% OOD Conf=0.9989 | Val Loss=0.3617 ID Acc=91.05% Adv Det=100.00% OOD Conf=0.9990
+  -> Saved new best checkpoint (score=0.9552) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 080/100] lr=0.01049->0.00955 | Train Loss=0.0099 (ID=0.0094, OOD=0.0010) ID Acc=99.77% Adv Det=100.00% OOD Conf=0.9990 | Val Loss=0.3565 ID Acc=91.61% Adv Det=100.00% OOD Conf=0.9990
+  -> Saved new best checkpoint (score=0.9581) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 081/100] lr=0.00955->0.00865 | Train Loss=0.0071 (ID=0.0067, OOD=0.0009) ID Acc=99.85% Adv Det=100.00% OOD Conf=0.9991 | Val Loss=0.3604 ID Acc=91.28% Adv Det=100.00% OOD Conf=0.9991
+[Epoch 082/100] lr=0.00865->0.00778 | Train Loss=0.0048 (ID=0.0044, OOD=0.0009) ID Acc=99.92% Adv Det=100.00% OOD Conf=0.9991 | Val Loss=0.3396 ID Acc=92.34% Adv Det=100.00% OOD Conf=0.9991
+  -> Saved new best checkpoint (score=0.9617) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 083/100] lr=0.00778->0.00696 | Train Loss=0.0036 (ID=0.0032, OOD=0.0008) ID Acc=99.94% Adv Det=100.00% OOD Conf=0.9992 | Val Loss=0.3435 ID Acc=92.39% Adv Det=100.00% OOD Conf=0.9992
+  -> Saved new best checkpoint (score=0.9620) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 084/100] lr=0.00696->0.00618 | Train Loss=0.0029 (ID=0.0025, OOD=0.0008) ID Acc=99.97% Adv Det=100.00% OOD Conf=0.9992 | Val Loss=0.3381 ID Acc=92.16% Adv Det=100.00% OOD Conf=0.9992
+[Epoch 085/100] lr=0.00618->0.00545 | Train Loss=0.0017 (ID=0.0013, OOD=0.0008) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9992 | Val Loss=0.3219 ID Acc=92.62% Adv Det=100.00% OOD Conf=0.9993
+  -> Saved new best checkpoint (score=0.9631) to './pre_trained_adv/densenet_cifar10_k_plus_1_pgd_best.pth'
+[Epoch 086/100] lr=0.00545->0.00476 | Train Loss=0.0014 (ID=0.0011, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3210 ID Acc=92.51% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 087/100] lr=0.00476->0.00411 | Train Loss=0.0013 (ID=0.0010, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3219 ID Acc=92.51% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 088/100] lr=0.00411->0.00351 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3265 ID Acc=92.34% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 089/100] lr=0.00351->0.00296 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3217 ID Acc=92.58% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 090/100] lr=0.00296->0.00245 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3194 ID Acc=92.46% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 091/100] lr=0.00245->0.00199 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3298 ID Acc=92.47% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 092/100] lr=0.00199->0.00157 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3259 ID Acc=92.51% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 093/100] lr=0.00157->0.00120 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3266 ID Acc=92.48% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 094/100] lr=0.00120->0.00089 | Train Loss=0.0012 (ID=0.0008, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3229 ID Acc=92.49% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 095/100] lr=0.00089->0.00062 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3274 ID Acc=92.50% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 096/100] lr=0.00062->0.00039 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3294 ID Acc=92.43% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 097/100] lr=0.00039->0.00022 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3266 ID Acc=92.49% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 098/100] lr=0.00022->0.00010 | Train Loss=0.0013 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3274 ID Acc=92.37% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 099/100] lr=0.00010->0.00002 | Train Loss=0.0012 (ID=0.0008, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3257 ID Acc=92.48% Adv Det=100.00% OOD Conf=0.9993
+[Epoch 100/100] lr=0.00002->0.00000 | Train Loss=0.0012 (ID=0.0009, OOD=0.0007) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.9993 | Val Loss=0.3265 ID Acc=92.47% Adv Det=100.00% OOD Conf=0.9993
+--- [4.2] Eval: k_plus_1 + pgd ---
+### adv_k_plus_1_pgd_densenet_cifar10 (`densenet` on `cifar10`, mode=`k_plus_1`, ID Acc=92.62%)
+
+| OOD Dataset | Score Method | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- |
+| svhn | one_minus_ood | 66.04% | 93.09% | 86.21% | 84.95% | 97.00% |
+| svhn | msp | 42.86% | 90.69% | 84.92% | 84.47% | 94.98% |
+| svhn | energy | 63.61% | 93.17% | 86.28% | 86.45% | 96.82% |
+| tin | one_minus_ood | 71.84% | 94.91% | 87.86% | 94.87% | 94.92% |
+| tin | msp | 42.60% | 90.27% | 83.78% | 91.86% | 87.96% |
+| tin | energy | 60.83% | 92.86% | 85.37% | 93.45% | 92.08% |
+| lsun | one_minus_ood | 84.90% | 97.37% | 91.38% | 97.43% | 97.42% |
+| lsun | msp | 56.99% | 93.76% | 87.62% | 94.99% | 92.36% |
+| lsun | energy | 78.11% | 96.22% | 89.66% | 96.61% | 95.87% |
+| gaussian | one_minus_ood | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | one_minus_ood | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| AVERAGE | one_minus_ood | 84.56% | 97.07% | 93.09% | 95.45% | 97.87% |
+| AVERAGE | msp | 68.49% | 94.95% | 91.26% | 94.26% | 95.06% |
+| AVERAGE | energy | 80.51% | 96.45% | 92.26% | 95.30% | 96.95% |
+
+### Side-by-Side OOD Detection Comparison
+
+| Model / Run | OOD Dataset | Score Method | ID Acc | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | energy | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | energy | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | msp | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | one_minus_ood | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | gaussian | msp | 94.09% | 85.40% | 97.36% | 95.21% | 99.74% | 67.13% |
+| baseline_odin_densenet_cifar10 | gaussian | odin | 94.09% | 100.00% | 99.77% | 99.52% | 99.98% | 92.74% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | energy | 92.64% | 66.14% | 94.29% | 87.42% | 94.95% | 93.51% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | msp | 92.64% | 46.03% | 92.08% | 86.29% | 93.65% | 89.84% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | one_minus_ood | 92.64% | 73.98% | 95.68% | 89.13% | 95.81% | 95.52% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | energy | 92.62% | 78.11% | 96.22% | 89.66% | 96.61% | 95.87% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | msp | 92.62% | 56.99% | 93.76% | 87.62% | 94.99% | 92.36% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | one_minus_ood | 92.62% | 84.90% | 97.37% | 91.38% | 97.43% | 97.42% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | energy | 92.34% | 94.56% | 99.01% | 94.84% | 98.94% | 99.12% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp | 92.34% | 85.01% | 97.82% | 91.66% | 97.94% | 97.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp_temp | 92.34% | 91.94% | 98.63% | 93.53% | 98.60% | 98.73% |
+| baseline_odin_densenet_cifar10 | lsun | msp | 94.09% | 69.82% | 95.91% | 90.84% | 96.88% | 94.56% |
+| baseline_odin_densenet_cifar10 | lsun | odin | 94.09% | 96.42% | 99.04% | 95.71% | 99.18% | 98.59% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | energy | 92.64% | 83.03% | 96.92% | 90.57% | 93.68% | 98.69% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | msp | 92.64% | 65.13% | 95.00% | 89.19% | 91.81% | 97.54% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | one_minus_ood | 92.64% | 80.98% | 96.03% | 89.78% | 89.90% | 98.38% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | energy | 92.62% | 63.61% | 93.17% | 86.28% | 86.45% | 96.82% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | msp | 92.62% | 42.86% | 90.69% | 84.92% | 84.47% | 94.98% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | one_minus_ood | 92.62% | 66.04% | 93.09% | 86.21% | 84.95% | 97.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | energy | 92.34% | 86.96% | 97.28% | 91.66% | 93.60% | 98.85% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp | 92.34% | 62.72% | 94.60% | 89.04% | 91.25% | 97.17% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp_temp | 92.34% | 81.15% | 96.44% | 90.39% | 92.79% | 98.36% |
+| baseline_odin_densenet_cifar10 | svhn | msp | 94.09% | 32.95% | 87.81% | 81.08% | 81.28% | 92.92% |
+| baseline_odin_densenet_cifar10 | svhn | odin | 94.09% | 30.65% | 83.04% | 75.25% | 71.80% | 91.11% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | energy | 92.64% | 50.90% | 90.85% | 83.39% | 92.14% | 89.53% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | msp | 92.64% | 35.35% | 88.95% | 82.59% | 91.15% | 86.01% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | one_minus_ood | 92.64% | 59.45% | 92.98% | 86.25% | 93.13% | 92.54% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | energy | 92.62% | 60.83% | 92.86% | 85.37% | 93.45% | 92.08% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | msp | 92.62% | 42.60% | 90.27% | 83.78% | 91.86% | 87.96% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | one_minus_ood | 92.62% | 71.84% | 94.91% | 87.86% | 94.87% | 94.92% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | energy | 92.34% | 93.32% | 98.71% | 94.21% | 98.53% | 98.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp | 92.34% | 83.28% | 97.43% | 90.80% | 97.44% | 97.57% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp_temp | 92.34% | 90.05% | 98.26% | 92.69% | 98.13% | 98.43% |
+| baseline_odin_densenet_cifar10 | tin | msp | 94.09% | 61.32% | 94.66% | 89.06% | 95.83% | 92.98% |
+| baseline_odin_densenet_cifar10 | tin | odin | 94.09% | 92.41% | 98.33% | 94.04% | 98.48% | 97.91% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | energy | 92.64% | 100.00% | 100.00% | 99.98% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | energy | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | msp | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | one_minus_ood | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | uniform | msp | 94.09% | 55.50% | 95.12% | 93.11% | 99.53% | 48.83% |
+| baseline_odin_densenet_cifar10 | uniform | odin | 94.09% | 100.00% | 99.53% | 98.82% | 99.96% | 88.47% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | energy | 92.64% | 80.01% | 96.41% | 92.27% | 96.15% | 96.34% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | msp | 92.64% | 69.30% | 95.21% | 91.61% | 95.32% | 94.68% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | one_minus_ood | 92.64% | 82.88% | 96.94% | 93.03% | 95.77% | 97.29% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | energy | 92.62% | 80.51% | 96.45% | 92.26% | 95.30% | 96.95% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | msp | 92.62% | 68.49% | 94.95% | 91.26% | 94.26% | 95.06% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | one_minus_ood | 92.62% | 84.56% | 97.07% | 93.09% | 95.45% | 97.87% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | energy | 92.34% | 94.97% | 99.00% | 96.14% | 98.21% | 99.37% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp | 92.34% | 86.20% | 97.97% | 94.30% | 97.32% | 98.52% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp_temp | 92.34% | 92.63% | 98.67% | 95.32% | 97.91% | 99.10% |
+| baseline_odin_densenet_cifar10 | AVERAGE | msp | 94.09% | 61.00% | 94.17% | 89.86% | 94.65% | 79.28% |
+| baseline_odin_densenet_cifar10 | AVERAGE | odin | 94.09% | 83.90% | 95.94% | 92.67% | 93.88% | 93.77% |
+
+Saved reports: {'json': './output/experiments/adv_ood/adv_k_plus_1_pgd_densenet_cifar10.json', 'csv': './output/experiments/adv_ood/adv_k_plus_1_pgd_densenet_cifar10.csv', 'md': './output/experiments/adv_ood/adv_k_plus_1_pgd_densenet_cifar10.md', 'comparison_md': './output/experiments/adv_ood/adv_k_plus_1_pgd_densenet_cifar10_comparison.md'}
+--- [4.3] Train: max_entropy + pgd ---
+Config: dataset=cifar10 (K=10) | net=densenet | mode=max_entropy | attack=pgd (eps=0.0314, steps=7) | lambda_ood=0.5 | device=cuda:0 | epochs=100
+[Epoch 001/100] lr=0.10000->0.09998 | Train Loss=1.7974 (ID=1.6006, OOD=0.3937) ID Acc=45.05% Adv Det=96.64% OOD Conf=0.6820 | Val Loss=1.5690 ID Acc=57.73% Adv Det=91.54% OOD Conf=0.6227
+  -> Saved new best checkpoint (score=0.7464) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 002/100] lr=0.09998->0.09990 | Train Loss=1.1859 (ID=1.0761, OOD=0.2195) ID Acc=64.04% Adv Det=96.99% OOD Conf=0.7486 | Val Loss=1.1254 ID Acc=63.89% Adv Det=97.76% OOD Conf=0.7832
+  -> Saved new best checkpoint (score=0.8083) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 003/100] lr=0.09990->0.09978 | Train Loss=0.8839 (ID=0.8366, OOD=0.0946) ID Acc=71.69% Adv Det=98.64% OOD Conf=0.8177 | Val Loss=1.0825 ID Acc=64.57% Adv Det=99.34% OOD Conf=0.8467
+  -> Saved new best checkpoint (score=0.8196) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 004/100] lr=0.09978->0.09961 | Train Loss=0.6960 (ID=0.6744, OOD=0.0431) ID Acc=77.18% Adv Det=99.35% OOD Conf=0.8553 | Val Loss=1.2908 ID Acc=59.80% Adv Det=99.60% OOD Conf=0.8652
+[Epoch 005/100] lr=0.09961->0.09938 | Train Loss=0.5868 (ID=0.5806, OOD=0.0124) ID Acc=79.95% Adv Det=99.89% OOD Conf=0.8783 | Val Loss=0.7325 ID Acc=74.23% Adv Det=99.94% OOD Conf=0.8682
+  -> Saved new best checkpoint (score=0.8708) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 006/100] lr=0.09938->0.09911 | Train Loss=0.5287 (ID=0.5242, OOD=0.0089) ID Acc=82.08% Adv Det=99.94% OOD Conf=0.8822 | Val Loss=0.8124 ID Acc=73.93% Adv Det=98.77% OOD Conf=0.8294
+[Epoch 007/100] lr=0.09911->0.09880 | Train Loss=0.4852 (ID=0.4814, OOD=0.0076) ID Acc=83.42% Adv Det=99.96% OOD Conf=0.8837 | Val Loss=0.6780 ID Acc=76.85% Adv Det=100.00% OOD Conf=0.8927
+  -> Saved new best checkpoint (score=0.8842) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 008/100] lr=0.09880->0.09843 | Train Loss=0.4547 (ID=0.4513, OOD=0.0068) ID Acc=84.40% Adv Det=99.95% OOD Conf=0.8854 | Val Loss=0.9702 ID Acc=69.52% Adv Det=99.94% OOD Conf=0.8862
+[Epoch 009/100] lr=0.09843->0.09801 | Train Loss=0.4368 (ID=0.4336, OOD=0.0064) ID Acc=85.15% Adv Det=99.96% OOD Conf=0.8860 | Val Loss=0.9065 ID Acc=73.07% Adv Det=100.00% OOD Conf=0.8891
+[Epoch 010/100] lr=0.09801->0.09755 | Train Loss=0.4195 (ID=0.4165, OOD=0.0061) ID Acc=85.75% Adv Det=99.95% OOD Conf=0.8863 | Val Loss=0.6377 ID Acc=79.31% Adv Det=98.73% OOD Conf=0.8376
+  -> Saved new best checkpoint (score=0.8902) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 011/100] lr=0.09755->0.09704 | Train Loss=0.4142 (ID=0.4113, OOD=0.0058) ID Acc=85.78% Adv Det=99.95% OOD Conf=0.8867 | Val Loss=0.8136 ID Acc=74.44% Adv Det=99.96% OOD Conf=0.8835
+[Epoch 012/100] lr=0.09704->0.09649 | Train Loss=0.3992 (ID=0.3965, OOD=0.0054) ID Acc=86.38% Adv Det=99.95% OOD Conf=0.8865 | Val Loss=0.6692 ID Acc=77.79% Adv Det=99.99% OOD Conf=0.8866
+[Epoch 013/100] lr=0.09649->0.09589 | Train Loss=0.3907 (ID=0.3878, OOD=0.0058) ID Acc=86.68% Adv Det=99.94% OOD Conf=0.8860 | Val Loss=0.8628 ID Acc=74.18% Adv Det=99.16% OOD Conf=0.8499
+[Epoch 014/100] lr=0.09589->0.09524 | Train Loss=0.3821 (ID=0.3795, OOD=0.0054) ID Acc=86.95% Adv Det=99.94% OOD Conf=0.8858 | Val Loss=0.6208 ID Acc=79.48% Adv Det=99.73% OOD Conf=0.8737
+  -> Saved new best checkpoint (score=0.8961) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 015/100] lr=0.09524->0.09455 | Train Loss=0.3725 (ID=0.3696, OOD=0.0058) ID Acc=87.37% Adv Det=99.94% OOD Conf=0.8861 | Val Loss=0.7643 ID Acc=76.25% Adv Det=99.49% OOD Conf=0.8677
+[Epoch 016/100] lr=0.09455->0.09382 | Train Loss=0.3632 (ID=0.3606, OOD=0.0052) ID Acc=87.67% Adv Det=99.96% OOD Conf=0.8859 | Val Loss=0.7446 ID Acc=74.84% Adv Det=100.00% OOD Conf=0.8807
+[Epoch 017/100] lr=0.09382->0.09304 | Train Loss=0.3557 (ID=0.3529, OOD=0.0056) ID Acc=87.94% Adv Det=99.94% OOD Conf=0.8864 | Val Loss=0.9281 ID Acc=72.81% Adv Det=99.94% OOD Conf=0.8745
+[Epoch 018/100] lr=0.09304->0.09222 | Train Loss=0.3556 (ID=0.3531, OOD=0.0050) ID Acc=88.01% Adv Det=99.95% OOD Conf=0.8861 | Val Loss=0.7303 ID Acc=77.29% Adv Det=98.14% OOD Conf=0.8484
+[Epoch 019/100] lr=0.09222->0.09135 | Train Loss=0.3439 (ID=0.3411, OOD=0.0056) ID Acc=88.36% Adv Det=99.94% OOD Conf=0.8859 | Val Loss=0.7873 ID Acc=76.08% Adv Det=99.92% OOD Conf=0.8680
+[Epoch 020/100] lr=0.09135->0.09045 | Train Loss=0.3369 (ID=0.3343, OOD=0.0054) ID Acc=88.44% Adv Det=99.93% OOD Conf=0.8866 | Val Loss=0.7629 ID Acc=75.76% Adv Det=99.67% OOD Conf=0.8712
+[Epoch 021/100] lr=0.09045->0.08951 | Train Loss=0.3285 (ID=0.3258, OOD=0.0055) ID Acc=88.79% Adv Det=99.95% OOD Conf=0.8859 | Val Loss=0.6933 ID Acc=77.02% Adv Det=99.41% OOD Conf=0.8663
+[Epoch 022/100] lr=0.08951->0.08853 | Train Loss=0.3203 (ID=0.3179, OOD=0.0048) ID Acc=89.25% Adv Det=99.96% OOD Conf=0.8859 | Val Loss=0.5712 ID Acc=81.44% Adv Det=99.90% OOD Conf=0.8772
+  -> Saved new best checkpoint (score=0.9067) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 023/100] lr=0.08853->0.08751 | Train Loss=0.3101 (ID=0.3078, OOD=0.0045) ID Acc=89.36% Adv Det=99.96% OOD Conf=0.8868 | Val Loss=0.6244 ID Acc=79.53% Adv Det=100.00% OOD Conf=0.8856
+[Epoch 024/100] lr=0.08751->0.08645 | Train Loss=0.3092 (ID=0.3064, OOD=0.0056) ID Acc=89.46% Adv Det=99.94% OOD Conf=0.8863 | Val Loss=0.9668 ID Acc=71.82% Adv Det=97.64% OOD Conf=0.8372
+[Epoch 025/100] lr=0.08645->0.08536 | Train Loss=0.3043 (ID=0.3015, OOD=0.0054) ID Acc=89.65% Adv Det=99.93% OOD Conf=0.8867 | Val Loss=1.0354 ID Acc=71.55% Adv Det=99.87% OOD Conf=0.8728
+[Epoch 026/100] lr=0.08536->0.08423 | Train Loss=0.2970 (ID=0.2946, OOD=0.0047) ID Acc=89.78% Adv Det=99.95% OOD Conf=0.8865 | Val Loss=0.7996 ID Acc=75.52% Adv Det=100.00% OOD Conf=0.8776
+[Epoch 027/100] lr=0.08423->0.08307 | Train Loss=0.2899 (ID=0.2876, OOD=0.0045) ID Acc=90.27% Adv Det=99.96% OOD Conf=0.8871 | Val Loss=0.5859 ID Acc=81.08% Adv Det=100.00% OOD Conf=0.8845
+[Epoch 028/100] lr=0.08307->0.08187 | Train Loss=0.2809 (ID=0.2782, OOD=0.0053) ID Acc=90.58% Adv Det=99.94% OOD Conf=0.8873 | Val Loss=0.9278 ID Acc=74.15% Adv Det=99.48% OOD Conf=0.8663
+[Epoch 029/100] lr=0.08187->0.08065 | Train Loss=0.2766 (ID=0.2744, OOD=0.0045) ID Acc=90.51% Adv Det=99.97% OOD Conf=0.8873 | Val Loss=0.5146 ID Acc=84.25% Adv Det=99.08% OOD Conf=0.8475
+  -> Saved new best checkpoint (score=0.9166) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 030/100] lr=0.08065->0.07939 | Train Loss=0.2714 (ID=0.2691, OOD=0.0046) ID Acc=90.84% Adv Det=99.96% OOD Conf=0.8875 | Val Loss=0.5763 ID Acc=81.02% Adv Det=100.00% OOD Conf=0.8866
+[Epoch 031/100] lr=0.07939->0.07810 | Train Loss=0.2666 (ID=0.2640, OOD=0.0053) ID Acc=90.85% Adv Det=99.95% OOD Conf=0.8867 | Val Loss=0.6428 ID Acc=79.72% Adv Det=99.63% OOD Conf=0.8775
+[Epoch 032/100] lr=0.07810->0.07679 | Train Loss=0.2637 (ID=0.2613, OOD=0.0049) ID Acc=91.06% Adv Det=99.95% OOD Conf=0.8871 | Val Loss=0.5660 ID Acc=82.28% Adv Det=99.80% OOD Conf=0.8833
+[Epoch 033/100] lr=0.07679->0.07545 | Train Loss=0.2561 (ID=0.2537, OOD=0.0048) ID Acc=91.48% Adv Det=99.95% OOD Conf=0.8876 | Val Loss=0.9571 ID Acc=73.38% Adv Det=99.90% OOD Conf=0.8842
+[Epoch 034/100] lr=0.07545->0.07409 | Train Loss=0.2500 (ID=0.2478, OOD=0.0044) ID Acc=91.53% Adv Det=99.96% OOD Conf=0.8872 | Val Loss=0.7776 ID Acc=75.64% Adv Det=99.57% OOD Conf=0.8681
+[Epoch 035/100] lr=0.07409->0.07270 | Train Loss=0.2474 (ID=0.2449, OOD=0.0051) ID Acc=91.60% Adv Det=99.94% OOD Conf=0.8870 | Val Loss=0.6880 ID Acc=79.29% Adv Det=99.87% OOD Conf=0.8718
+[Epoch 036/100] lr=0.07270->0.07129 | Train Loss=0.2417 (ID=0.2394, OOD=0.0045) ID Acc=91.75% Adv Det=99.94% OOD Conf=0.8877 | Val Loss=0.4761 ID Acc=85.19% Adv Det=99.59% OOD Conf=0.8722
+  -> Saved new best checkpoint (score=0.9239) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 037/100] lr=0.07129->0.06986 | Train Loss=0.2358 (ID=0.2338, OOD=0.0041) ID Acc=91.92% Adv Det=99.96% OOD Conf=0.8875 | Val Loss=0.6618 ID Acc=80.17% Adv Det=99.73% OOD Conf=0.8784
+[Epoch 038/100] lr=0.06986->0.06841 | Train Loss=0.2251 (ID=0.2228, OOD=0.0045) ID Acc=92.40% Adv Det=99.96% OOD Conf=0.8886 | Val Loss=0.5550 ID Acc=82.36% Adv Det=100.00% OOD Conf=0.8895
+[Epoch 039/100] lr=0.06841->0.06694 | Train Loss=0.2224 (ID=0.2205, OOD=0.0038) ID Acc=92.30% Adv Det=99.97% OOD Conf=0.8880 | Val Loss=0.6611 ID Acc=80.39% Adv Det=99.98% OOD Conf=0.8825
+[Epoch 040/100] lr=0.06694->0.06545 | Train Loss=0.2137 (ID=0.2117, OOD=0.0041) ID Acc=92.72% Adv Det=99.97% OOD Conf=0.8878 | Val Loss=0.7170 ID Acc=80.10% Adv Det=99.88% OOD Conf=0.8789
+[Epoch 041/100] lr=0.06545->0.06395 | Train Loss=0.2094 (ID=0.2078, OOD=0.0032) ID Acc=92.94% Adv Det=99.98% OOD Conf=0.8885 | Val Loss=0.5313 ID Acc=82.79% Adv Det=99.98% OOD Conf=0.8824
+[Epoch 042/100] lr=0.06395->0.06243 | Train Loss=0.2039 (ID=0.2019, OOD=0.0040) ID Acc=93.06% Adv Det=99.97% OOD Conf=0.8881 | Val Loss=0.5386 ID Acc=83.44% Adv Det=99.88% OOD Conf=0.8745
+[Epoch 043/100] lr=0.06243->0.06091 | Train Loss=0.1931 (ID=0.1910, OOD=0.0042) ID Acc=93.46% Adv Det=99.95% OOD Conf=0.8880 | Val Loss=0.5250 ID Acc=84.24% Adv Det=99.97% OOD Conf=0.8890
+[Epoch 044/100] lr=0.06091->0.05937 | Train Loss=0.1915 (ID=0.1897, OOD=0.0036) ID Acc=93.40% Adv Det=99.96% OOD Conf=0.8883 | Val Loss=0.5319 ID Acc=84.03% Adv Det=99.56% OOD Conf=0.8718
+[Epoch 045/100] lr=0.05937->0.05782 | Train Loss=0.1879 (ID=0.1860, OOD=0.0038) ID Acc=93.55% Adv Det=99.96% OOD Conf=0.8883 | Val Loss=0.3881 ID Acc=87.17% Adv Det=99.95% OOD Conf=0.8861
+  -> Saved new best checkpoint (score=0.9356) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 046/100] lr=0.05782->0.05627 | Train Loss=0.1804 (ID=0.1786, OOD=0.0035) ID Acc=93.93% Adv Det=99.97% OOD Conf=0.8890 | Val Loss=0.5233 ID Acc=84.04% Adv Det=99.98% OOD Conf=0.8909
+[Epoch 047/100] lr=0.05627->0.05471 | Train Loss=0.1749 (ID=0.1729, OOD=0.0040) ID Acc=94.08% Adv Det=99.96% OOD Conf=0.8886 | Val Loss=0.4657 ID Acc=85.46% Adv Det=100.00% OOD Conf=0.8889
+[Epoch 048/100] lr=0.05471->0.05314 | Train Loss=0.1695 (ID=0.1678, OOD=0.0034) ID Acc=94.34% Adv Det=99.97% OOD Conf=0.8888 | Val Loss=0.3879 ID Acc=87.50% Adv Det=99.97% OOD Conf=0.8837
+  -> Saved new best checkpoint (score=0.9374) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 049/100] lr=0.05314->0.05157 | Train Loss=0.1660 (ID=0.1640, OOD=0.0038) ID Acc=94.40% Adv Det=99.95% OOD Conf=0.8889 | Val Loss=0.4475 ID Acc=85.76% Adv Det=99.96% OOD Conf=0.8894
+[Epoch 050/100] lr=0.05157->0.05000 | Train Loss=0.1541 (ID=0.1528, OOD=0.0027) ID Acc=94.78% Adv Det=99.98% OOD Conf=0.8899 | Val Loss=0.3754 ID Acc=87.91% Adv Det=99.89% OOD Conf=0.8879
+  -> Saved new best checkpoint (score=0.9390) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 051/100] lr=0.05000->0.04843 | Train Loss=0.1530 (ID=0.1512, OOD=0.0036) ID Acc=94.87% Adv Det=99.96% OOD Conf=0.8890 | Val Loss=0.4338 ID Acc=86.48% Adv Det=100.00% OOD Conf=0.8896
+[Epoch 052/100] lr=0.04843->0.04686 | Train Loss=0.1469 (ID=0.1448, OOD=0.0042) ID Acc=95.02% Adv Det=99.96% OOD Conf=0.8887 | Val Loss=0.3715 ID Acc=88.03% Adv Det=100.00% OOD Conf=0.8919
+  -> Saved new best checkpoint (score=0.9402) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 053/100] lr=0.04686->0.04529 | Train Loss=0.1380 (ID=0.1364, OOD=0.0032) ID Acc=95.39% Adv Det=99.97% OOD Conf=0.8892 | Val Loss=0.3897 ID Acc=87.84% Adv Det=99.86% OOD Conf=0.8821
+[Epoch 054/100] lr=0.04529->0.04373 | Train Loss=0.1346 (ID=0.1332, OOD=0.0028) ID Acc=95.48% Adv Det=99.98% OOD Conf=0.8896 | Val Loss=0.4363 ID Acc=86.24% Adv Det=100.00% OOD Conf=0.8872
+[Epoch 055/100] lr=0.04373->0.04218 | Train Loss=0.1291 (ID=0.1275, OOD=0.0033) ID Acc=95.64% Adv Det=99.96% OOD Conf=0.8900 | Val Loss=0.4173 ID Acc=86.50% Adv Det=100.00% OOD Conf=0.8932
+[Epoch 056/100] lr=0.04218->0.04063 | Train Loss=0.1223 (ID=0.1211, OOD=0.0024) ID Acc=95.94% Adv Det=99.98% OOD Conf=0.8899 | Val Loss=0.4360 ID Acc=86.93% Adv Det=99.77% OOD Conf=0.8745
+[Epoch 057/100] lr=0.04063->0.03909 | Train Loss=0.1125 (ID=0.1111, OOD=0.0029) ID Acc=96.29% Adv Det=99.97% OOD Conf=0.8906 | Val Loss=0.4362 ID Acc=86.65% Adv Det=99.97% OOD Conf=0.8808
+[Epoch 058/100] lr=0.03909->0.03757 | Train Loss=0.1098 (ID=0.1085, OOD=0.0025) ID Acc=96.40% Adv Det=99.97% OOD Conf=0.8904 | Val Loss=0.4807 ID Acc=85.21% Adv Det=99.96% OOD Conf=0.8831
+[Epoch 059/100] lr=0.03757->0.03605 | Train Loss=0.1052 (ID=0.1041, OOD=0.0024) ID Acc=96.50% Adv Det=99.97% OOD Conf=0.8909 | Val Loss=0.3988 ID Acc=87.98% Adv Det=99.95% OOD Conf=0.8873
+[Epoch 060/100] lr=0.03605->0.03455 | Train Loss=0.0995 (ID=0.0983, OOD=0.0023) ID Acc=96.76% Adv Det=99.98% OOD Conf=0.8908 | Val Loss=0.4502 ID Acc=86.49% Adv Det=100.00% OOD Conf=0.8923
+[Epoch 061/100] lr=0.03455->0.03306 | Train Loss=0.0906 (ID=0.0894, OOD=0.0024) ID Acc=97.03% Adv Det=99.98% OOD Conf=0.8910 | Val Loss=0.3919 ID Acc=88.64% Adv Det=99.94% OOD Conf=0.8884
+  -> Saved new best checkpoint (score=0.9429) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 062/100] lr=0.03306->0.03159 | Train Loss=0.0873 (ID=0.0862, OOD=0.0021) ID Acc=97.17% Adv Det=99.98% OOD Conf=0.8913 | Val Loss=0.4893 ID Acc=85.37% Adv Det=99.99% OOD Conf=0.8910
+[Epoch 063/100] lr=0.03159->0.03014 | Train Loss=0.0774 (ID=0.0764, OOD=0.0019) ID Acc=97.57% Adv Det=99.99% OOD Conf=0.8914 | Val Loss=0.4735 ID Acc=86.91% Adv Det=98.26% OOD Conf=0.8606
+[Epoch 064/100] lr=0.03014->0.02871 | Train Loss=0.0756 (ID=0.0744, OOD=0.0022) ID Acc=97.61% Adv Det=99.97% OOD Conf=0.8915 | Val Loss=0.4519 ID Acc=87.08% Adv Det=100.00% OOD Conf=0.8927
+[Epoch 065/100] lr=0.02871->0.02730 | Train Loss=0.0707 (ID=0.0697, OOD=0.0021) ID Acc=97.83% Adv Det=99.98% OOD Conf=0.8918 | Val Loss=0.3622 ID Acc=89.19% Adv Det=100.00% OOD Conf=0.8907
+  -> Saved new best checkpoint (score=0.9460) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 066/100] lr=0.02730->0.02591 | Train Loss=0.0652 (ID=0.0645, OOD=0.0015) ID Acc=97.89% Adv Det=99.99% OOD Conf=0.8923 | Val Loss=0.4240 ID Acc=87.81% Adv Det=99.92% OOD Conf=0.8886
+[Epoch 067/100] lr=0.02591->0.02455 | Train Loss=0.0634 (ID=0.0624, OOD=0.0020) ID Acc=97.97% Adv Det=99.98% OOD Conf=0.8918 | Val Loss=0.4630 ID Acc=87.44% Adv Det=99.92% OOD Conf=0.8900
+[Epoch 068/100] lr=0.02455->0.02321 | Train Loss=0.0544 (ID=0.0535, OOD=0.0018) ID Acc=98.37% Adv Det=99.99% OOD Conf=0.8924 | Val Loss=0.4084 ID Acc=88.41% Adv Det=99.98% OOD Conf=0.8876
+[Epoch 069/100] lr=0.02321->0.02190 | Train Loss=0.0520 (ID=0.0512, OOD=0.0017) ID Acc=98.41% Adv Det=99.98% OOD Conf=0.8929 | Val Loss=0.5066 ID Acc=86.73% Adv Det=99.94% OOD Conf=0.8903
+[Epoch 070/100] lr=0.02190->0.02061 | Train Loss=0.0458 (ID=0.0450, OOD=0.0016) ID Acc=98.58% Adv Det=99.98% OOD Conf=0.8931 | Val Loss=0.3799 ID Acc=89.40% Adv Det=100.00% OOD Conf=0.8900
+  -> Saved new best checkpoint (score=0.9470) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 071/100] lr=0.02061->0.01935 | Train Loss=0.0422 (ID=0.0415, OOD=0.0015) ID Acc=98.74% Adv Det=99.98% OOD Conf=0.8933 | Val Loss=0.3872 ID Acc=89.40% Adv Det=99.19% OOD Conf=0.8734
+[Epoch 072/100] lr=0.01935->0.01813 | Train Loss=0.0385 (ID=0.0378, OOD=0.0014) ID Acc=98.87% Adv Det=99.99% OOD Conf=0.8933 | Val Loss=0.4207 ID Acc=89.89% Adv Det=97.76% OOD Conf=0.8577
+[Epoch 073/100] lr=0.01813->0.01693 | Train Loss=0.0343 (ID=0.0337, OOD=0.0011) ID Acc=99.01% Adv Det=99.99% OOD Conf=0.8939 | Val Loss=0.4470 ID Acc=88.31% Adv Det=100.00% OOD Conf=0.8887
+[Epoch 074/100] lr=0.01693->0.01577 | Train Loss=0.0293 (ID=0.0289, OOD=0.0009) ID Acc=99.13% Adv Det=99.99% OOD Conf=0.8940 | Val Loss=0.3812 ID Acc=89.38% Adv Det=99.95% OOD Conf=0.8931
+[Epoch 075/100] lr=0.01577->0.01464 | Train Loss=0.0275 (ID=0.0271, OOD=0.0008) ID Acc=99.22% Adv Det=99.99% OOD Conf=0.8948 | Val Loss=0.3985 ID Acc=89.68% Adv Det=99.99% OOD Conf=0.8943
+  -> Saved new best checkpoint (score=0.9484) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 076/100] lr=0.01464->0.01355 | Train Loss=0.0236 (ID=0.0232, OOD=0.0009) ID Acc=99.34% Adv Det=99.99% OOD Conf=0.8948 | Val Loss=0.3829 ID Acc=89.82% Adv Det=99.94% OOD Conf=0.8935
+  -> Saved new best checkpoint (score=0.9488) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 077/100] lr=0.01355->0.01249 | Train Loss=0.0164 (ID=0.0160, OOD=0.0008) ID Acc=99.60% Adv Det=99.99% OOD Conf=0.8956 | Val Loss=0.4848 ID Acc=88.99% Adv Det=99.89% OOD Conf=0.8914
+[Epoch 078/100] lr=0.01249->0.01147 | Train Loss=0.0155 (ID=0.0152, OOD=0.0005) ID Acc=99.59% Adv Det=99.99% OOD Conf=0.8958 | Val Loss=0.3903 ID Acc=90.34% Adv Det=100.00% OOD Conf=0.8959
+  -> Saved new best checkpoint (score=0.9517) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 079/100] lr=0.01147->0.01049 | Train Loss=0.0114 (ID=0.0111, OOD=0.0005) ID Acc=99.74% Adv Det=99.99% OOD Conf=0.8961 | Val Loss=0.3584 ID Acc=91.19% Adv Det=100.00% OOD Conf=0.8956
+  -> Saved new best checkpoint (score=0.9560) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 080/100] lr=0.01049->0.00955 | Train Loss=0.0091 (ID=0.0089, OOD=0.0004) ID Acc=99.77% Adv Det=100.00% OOD Conf=0.8966 | Val Loss=0.4108 ID Acc=90.20% Adv Det=99.99% OOD Conf=0.8957
+[Epoch 081/100] lr=0.00955->0.00865 | Train Loss=0.0065 (ID=0.0062, OOD=0.0005) ID Acc=99.89% Adv Det=99.99% OOD Conf=0.8969 | Val Loss=0.3471 ID Acc=91.50% Adv Det=99.98% OOD Conf=0.8967
+  -> Saved new best checkpoint (score=0.9574) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 082/100] lr=0.00865->0.00778 | Train Loss=0.0049 (ID=0.0049, OOD=0.0002) ID Acc=99.91% Adv Det=100.00% OOD Conf=0.8974 | Val Loss=0.3360 ID Acc=91.76% Adv Det=99.95% OOD Conf=0.8965
+  -> Saved new best checkpoint (score=0.9586) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 083/100] lr=0.00778->0.00696 | Train Loss=0.0027 (ID=0.0027, OOD=0.0001) ID Acc=99.96% Adv Det=100.00% OOD Conf=0.8979 | Val Loss=0.3234 ID Acc=92.39% Adv Det=100.00% OOD Conf=0.8979
+  -> Saved new best checkpoint (score=0.9620) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 084/100] lr=0.00696->0.00618 | Train Loss=0.0021 (ID=0.0020, OOD=0.0001) ID Acc=99.97% Adv Det=100.00% OOD Conf=0.8982 | Val Loss=0.3340 ID Acc=92.03% Adv Det=100.00% OOD Conf=0.8980
+[Epoch 085/100] lr=0.00618->0.00545 | Train Loss=0.0014 (ID=0.0013, OOD=0.0001) ID Acc=99.99% Adv Det=100.00% OOD Conf=0.8983 | Val Loss=0.3304 ID Acc=92.39% Adv Det=100.00% OOD Conf=0.8985
+[Epoch 086/100] lr=0.00545->0.00476 | Train Loss=0.0012 (ID=0.0012, OOD=0.0001) ID Acc=99.99% Adv Det=100.00% OOD Conf=0.8985 | Val Loss=0.3200 ID Acc=92.66% Adv Det=99.99% OOD Conf=0.8979
+  -> Saved new best checkpoint (score=0.9632) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 087/100] lr=0.00476->0.00411 | Train Loss=0.0011 (ID=0.0010, OOD=0.0001) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8986 | Val Loss=0.3180 ID Acc=92.68% Adv Det=99.99% OOD Conf=0.8987
+  -> Saved new best checkpoint (score=0.9633) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 088/100] lr=0.00411->0.00351 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3219 ID Acc=92.47% Adv Det=100.00% OOD Conf=0.8987
+[Epoch 089/100] lr=0.00351->0.00296 | Train Loss=0.0009 (ID=0.0009, OOD=0.0001) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8988 | Val Loss=0.3235 ID Acc=92.59% Adv Det=100.00% OOD Conf=0.8987
+[Epoch 090/100] lr=0.00296->0.00245 | Train Loss=0.0009 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8989 | Val Loss=0.3216 ID Acc=92.62% Adv Det=100.00% OOD Conf=0.8989
+[Epoch 091/100] lr=0.00245->0.00199 | Train Loss=0.0009 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8989 | Val Loss=0.3229 ID Acc=92.50% Adv Det=100.00% OOD Conf=0.8987
+[Epoch 092/100] lr=0.00199->0.00157 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8989 | Val Loss=0.3237 ID Acc=92.63% Adv Det=100.00% OOD Conf=0.8990
+[Epoch 093/100] lr=0.00157->0.00120 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3214 ID Acc=92.57% Adv Det=99.99% OOD Conf=0.8988
+[Epoch 094/100] lr=0.00120->0.00089 | Train Loss=0.0009 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3237 ID Acc=92.63% Adv Det=99.99% OOD Conf=0.8989
+[Epoch 095/100] lr=0.00089->0.00062 | Train Loss=0.0008 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3228 ID Acc=92.66% Adv Det=100.00% OOD Conf=0.8988
+[Epoch 096/100] lr=0.00062->0.00039 | Train Loss=0.0008 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3248 ID Acc=92.49% Adv Det=100.00% OOD Conf=0.8990
+[Epoch 097/100] lr=0.00039->0.00022 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3225 ID Acc=92.63% Adv Det=100.00% OOD Conf=0.8990
+[Epoch 098/100] lr=0.00022->0.00010 | Train Loss=0.0009 (ID=0.0009, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8991 | Val Loss=0.3243 ID Acc=92.56% Adv Det=100.00% OOD Conf=0.8991
+[Epoch 099/100] lr=0.00010->0.00002 | Train Loss=0.0008 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8991 | Val Loss=0.3244 ID Acc=92.72% Adv Det=100.00% OOD Conf=0.8990
+  -> Saved new best checkpoint (score=0.9636) to './pre_trained_adv/densenet_cifar10_max_entropy_pgd_best.pth'
+[Epoch 100/100] lr=0.00002->0.00000 | Train Loss=0.0009 (ID=0.0008, OOD=0.0000) ID Acc=100.00% Adv Det=100.00% OOD Conf=0.8990 | Val Loss=0.3229 ID Acc=92.67% Adv Det=100.00% OOD Conf=0.8989
+--- [4.4] Final Unified Comparison: max_entropy + pgd vs All ---
+### adv_max_entropy_pgd_densenet_cifar10 (`densenet` on `cifar10`, mode=`max_entropy`, ID Acc=92.70%)
+
+| OOD Dataset | Score Method | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- |
+| svhn | msp | 43.28% | 91.83% | 86.15% | 88.31% | 95.20% |
+| svhn | msp_temp | 61.42% | 93.73% | 87.16% | 89.73% | 96.64% |
+| svhn | energy | 70.39% | 94.81% | 88.11% | 90.67% | 97.35% |
+| tin | msp | 35.78% | 88.37% | 82.09% | 89.91% | 85.19% |
+| tin | msp_temp | 46.89% | 89.60% | 82.42% | 90.45% | 87.61% |
+| tin | energy | 50.38% | 89.98% | 82.61% | 90.50% | 88.25% |
+| lsun | msp | 43.11% | 91.07% | 84.80% | 92.72% | 88.33% |
+| lsun | msp_temp | 59.12% | 92.84% | 85.84% | 93.74% | 91.24% |
+| lsun | energy | 66.20% | 93.76% | 86.83% | 94.32% | 92.31% |
+| gaussian | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | msp_temp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| gaussian | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | msp_temp | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| uniform | energy | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| AVERAGE | msp | 64.43% | 94.25% | 90.61% | 94.19% | 93.74% |
+| AVERAGE | msp_temp | 73.49% | 95.23% | 91.09% | 94.78% | 95.10% |
+| AVERAGE | energy | 77.39% | 95.71% | 91.51% | 95.10% | 95.58% |
+
+### Side-by-Side OOD Detection Comparison
+
+| Model / Run | OOD Dataset | Score Method | ID Acc | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | energy | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | gaussian | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | energy | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | msp | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | gaussian | one_minus_ood | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | gaussian | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | gaussian | energy | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | gaussian | msp | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | gaussian | msp_temp | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | gaussian | msp | 94.09% | 85.40% | 97.36% | 95.21% | 99.74% | 67.13% |
+| baseline_odin_densenet_cifar10 | gaussian | odin | 94.09% | 100.00% | 99.77% | 99.52% | 99.98% | 92.74% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | energy | 92.64% | 66.14% | 94.29% | 87.42% | 94.95% | 93.51% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | msp | 92.64% | 46.03% | 92.08% | 86.29% | 93.65% | 89.84% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | lsun | one_minus_ood | 92.64% | 73.98% | 95.68% | 89.13% | 95.81% | 95.52% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | energy | 92.62% | 78.11% | 96.22% | 89.66% | 96.61% | 95.87% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | msp | 92.62% | 56.99% | 93.76% | 87.62% | 94.99% | 92.36% |
+| adv_k_plus_1_pgd_densenet_cifar10 | lsun | one_minus_ood | 92.62% | 84.90% | 97.37% | 91.38% | 97.43% | 97.42% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | energy | 92.34% | 94.56% | 99.01% | 94.84% | 98.94% | 99.12% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp | 92.34% | 85.01% | 97.82% | 91.66% | 97.94% | 97.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | lsun | msp_temp | 92.34% | 91.94% | 98.63% | 93.53% | 98.60% | 98.73% |
+| adv_max_entropy_pgd_densenet_cifar10 | lsun | energy | 92.70% | 66.20% | 93.76% | 86.83% | 94.32% | 92.31% |
+| adv_max_entropy_pgd_densenet_cifar10 | lsun | msp | 92.70% | 43.11% | 91.07% | 84.80% | 92.72% | 88.33% |
+| adv_max_entropy_pgd_densenet_cifar10 | lsun | msp_temp | 92.70% | 59.12% | 92.84% | 85.84% | 93.74% | 91.24% |
+| baseline_odin_densenet_cifar10 | lsun | msp | 94.09% | 69.82% | 95.91% | 90.84% | 96.88% | 94.56% |
+| baseline_odin_densenet_cifar10 | lsun | odin | 94.09% | 96.42% | 99.04% | 95.71% | 99.18% | 98.59% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | energy | 92.64% | 83.03% | 96.92% | 90.57% | 93.68% | 98.69% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | msp | 92.64% | 65.13% | 95.00% | 89.19% | 91.81% | 97.54% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | svhn | one_minus_ood | 92.64% | 80.98% | 96.03% | 89.78% | 89.90% | 98.38% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | energy | 92.62% | 63.61% | 93.17% | 86.28% | 86.45% | 96.82% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | msp | 92.62% | 42.86% | 90.69% | 84.92% | 84.47% | 94.98% |
+| adv_k_plus_1_pgd_densenet_cifar10 | svhn | one_minus_ood | 92.62% | 66.04% | 93.09% | 86.21% | 84.95% | 97.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | energy | 92.34% | 86.96% | 97.28% | 91.66% | 93.60% | 98.85% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp | 92.34% | 62.72% | 94.60% | 89.04% | 91.25% | 97.17% |
+| adv_max_entropy_fgsm_densenet_cifar10 | svhn | msp_temp | 92.34% | 81.15% | 96.44% | 90.39% | 92.79% | 98.36% |
+| adv_max_entropy_pgd_densenet_cifar10 | svhn | energy | 92.70% | 70.39% | 94.81% | 88.11% | 90.67% | 97.35% |
+| adv_max_entropy_pgd_densenet_cifar10 | svhn | msp | 92.70% | 43.28% | 91.83% | 86.15% | 88.31% | 95.20% |
+| adv_max_entropy_pgd_densenet_cifar10 | svhn | msp_temp | 92.70% | 61.42% | 93.73% | 87.16% | 89.73% | 96.64% |
+| baseline_odin_densenet_cifar10 | svhn | msp | 94.09% | 32.95% | 87.81% | 81.08% | 81.28% | 92.92% |
+| baseline_odin_densenet_cifar10 | svhn | odin | 94.09% | 30.65% | 83.04% | 75.25% | 71.80% | 91.11% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | energy | 92.64% | 50.90% | 90.85% | 83.39% | 92.14% | 89.53% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | msp | 92.64% | 35.35% | 88.95% | 82.59% | 91.15% | 86.01% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | tin | one_minus_ood | 92.64% | 59.45% | 92.98% | 86.25% | 93.13% | 92.54% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | energy | 92.62% | 60.83% | 92.86% | 85.37% | 93.45% | 92.08% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | msp | 92.62% | 42.60% | 90.27% | 83.78% | 91.86% | 87.96% |
+| adv_k_plus_1_pgd_densenet_cifar10 | tin | one_minus_ood | 92.62% | 71.84% | 94.91% | 87.86% | 94.87% | 94.92% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | energy | 92.34% | 93.32% | 98.71% | 94.21% | 98.53% | 98.88% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp | 92.34% | 83.28% | 97.43% | 90.80% | 97.44% | 97.57% |
+| adv_max_entropy_fgsm_densenet_cifar10 | tin | msp_temp | 92.34% | 90.05% | 98.26% | 92.69% | 98.13% | 98.43% |
+| adv_max_entropy_pgd_densenet_cifar10 | tin | energy | 92.70% | 50.38% | 89.98% | 82.61% | 90.50% | 88.25% |
+| adv_max_entropy_pgd_densenet_cifar10 | tin | msp | 92.70% | 35.78% | 88.37% | 82.09% | 89.91% | 85.19% |
+| adv_max_entropy_pgd_densenet_cifar10 | tin | msp_temp | 92.70% | 46.89% | 89.60% | 82.42% | 90.45% | 87.61% |
+| baseline_odin_densenet_cifar10 | tin | msp | 94.09% | 61.32% | 94.66% | 89.06% | 95.83% | 92.98% |
+| baseline_odin_densenet_cifar10 | tin | odin | 94.09% | 92.41% | 98.33% | 94.04% | 98.48% | 97.91% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | energy | 92.64% | 100.00% | 100.00% | 99.98% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | msp | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | uniform | one_minus_ood | 92.64% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | energy | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | msp | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_k_plus_1_pgd_densenet_cifar10 | uniform | one_minus_ood | 92.62% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | energy | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_fgsm_densenet_cifar10 | uniform | msp_temp | 92.34% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | uniform | energy | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | uniform | msp | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| adv_max_entropy_pgd_densenet_cifar10 | uniform | msp_temp | 92.70% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% |
+| baseline_odin_densenet_cifar10 | uniform | msp | 94.09% | 55.50% | 95.12% | 93.11% | 99.53% | 48.83% |
+| baseline_odin_densenet_cifar10 | uniform | odin | 94.09% | 100.00% | 99.53% | 98.82% | 99.96% | 88.47% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | energy | 92.64% | 80.01% | 96.41% | 92.27% | 96.15% | 96.34% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | msp | 92.64% | 69.30% | 95.21% | 91.61% | 95.32% | 94.68% |
+| adv_k_plus_1_fgsm_densenet_cifar10 | AVERAGE | one_minus_ood | 92.64% | 82.88% | 96.94% | 93.03% | 95.77% | 97.29% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | energy | 92.62% | 80.51% | 96.45% | 92.26% | 95.30% | 96.95% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | msp | 92.62% | 68.49% | 94.95% | 91.26% | 94.26% | 95.06% |
+| adv_k_plus_1_pgd_densenet_cifar10 | AVERAGE | one_minus_ood | 92.62% | 84.56% | 97.07% | 93.09% | 95.45% | 97.87% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | energy | 92.34% | 94.97% | 99.00% | 96.14% | 98.21% | 99.37% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp | 92.34% | 86.20% | 97.97% | 94.30% | 97.32% | 98.52% |
+| adv_max_entropy_fgsm_densenet_cifar10 | AVERAGE | msp_temp | 92.34% | 92.63% | 98.67% | 95.32% | 97.91% | 99.10% |
+| adv_max_entropy_pgd_densenet_cifar10 | AVERAGE | energy | 92.70% | 77.39% | 95.71% | 91.51% | 95.10% | 95.58% |
+| adv_max_entropy_pgd_densenet_cifar10 | AVERAGE | msp | 92.70% | 64.43% | 94.25% | 90.61% | 94.19% | 93.74% |
+| adv_max_entropy_pgd_densenet_cifar10 | AVERAGE | msp_temp | 92.70% | 73.49% | 95.23% | 91.09% | 94.78% | 95.10% |
+| baseline_odin_densenet_cifar10 | AVERAGE | msp | 94.09% | 61.00% | 94.17% | 89.86% | 94.65% | 79.28% |
+| baseline_odin_densenet_cifar10 | AVERAGE | odin | 94.09% | 83.90% | 95.94% | 92.67% | 93.88% | 93.77% |
+
+Saved reports: {'json': './output/experiments/adv_ood/adv_max_entropy_pgd_densenet_cifar10.json', 'csv': './output/experiments/adv_ood/adv_max_entropy_pgd_densenet_cifar10.csv', 'md': './output/experiments/adv_ood/adv_max_entropy_pgd_densenet_cifar10.md', 'comparison_md': './output/experiments/adv_ood/adv_max_entropy_pgd_densenet_cifar10_comparison.md'}
+
+STAGE 3 & 4 FINISHED SUCCESSFULLY!

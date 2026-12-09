@@ -1,0 +1,215 @@
+============================================================
+[Stage 0] Environment & Dependency Check
+============================================================
+Looking in indexes: http://mirrors.aliyun.com/pypi/simple
+Collecting scipy
+  Downloading http://mirrors.aliyun.com/pypi/packages/df/64/ff35eb9e54894cf471ff4716abd3c81eb0a0626869217ce3e6ba4ccf17d7/scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 580.6 kB/s eta 0:00:00
+Collecting scikit-learn
+  Downloading http://mirrors.aliyun.com/pypi/packages/8e/57/a50162f3d29feb979ab6347c6debda506dfb525bcff3c50dd17606651c7e/scikit_learn-1.9.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 586.3 kB/s eta 0:00:00
+Requirement already satisfied: numpy<2.8,>=2.0.0 in /root/miniconda3/lib/python3.12/site-packages (from scipy) (2.3.2)
+Collecting joblib>=1.4.0 (from scikit-learn)
+  Downloading http://mirrors.aliyun.com/pypi/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl (306 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 306.1/306.1 kB 633.0 kB/s eta 0:00:00
+Collecting narwhals>=2.0.1 (from scikit-learn)
+  Downloading http://mirrors.aliyun.com/pypi/packages/44/ba/8a0631253bf37ddfa3b5723bc1d8f955e77b31ed62ed92698137cc0325ac/narwhals-2.30.0-py3-none-any.whl (510 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.2/510.2 kB 548.9 kB/s eta 0:00:00
+Collecting threadpoolctl>=3.5.0 (from scikit-learn)
+  Downloading http://mirrors.aliyun.com/pypi/packages/54/1b/831f2de4840a25db1dd7b1afea433ccafe6bb10aca07e13264f2079462d0/threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn)
+  Downloading http://mirrors.aliyun.com/pypi/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Installing collected packages: threadpoolctl, scipy, narwhals, cloudpickle, joblib, scikit-learn
+Successfully installed cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.30.0 scikit-learn-1.9.1 scipy-1.18.1 threadpoolctl-3.8.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+PyTorch: 2.8.0+cu128 | CUDA: True | GPU: NVIDIA GeForce RTX 4080 SUPER
+Tue Dec  8 12:31:27 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.71.05              Driver Version: 595.71.05      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4080 ...    On  |   00000000:32:00.0 Off |                  N/A |
+| 30%   29C    P8             14W /  320W |       1MiB /  32760MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+
+============================================================
+[Stage 1] Baseline (MSP) & ODIN Evaluation (DenseNet-100 / CIFAR-10)
+============================================================
+### baseline_odin_densenet_cifar10 (`densenet` on `cifar10`, mode=`baseline`, ID Acc=94.09%)
+
+| OOD Dataset | Score Method | TNR@TPR95 | AUROC | Detection Acc | AUPR-In | AUPR-Out |
+| --- | --- | --- | --- | --- | --- | --- |
+| svhn | msp | 32.95% | 87.81% | 81.08% | 81.28% | 92.92% |
+| svhn | odin | 30.65% | 83.04% | 75.25% | 71.80% | 91.11% |
+| tin | msp | 61.32% | 94.66% | 89.06% | 95.83% | 92.98% |
+| tin | odin | 92.41% | 98.33% | 94.04% | 98.48% | 97.91% |
+| lsun | msp | 69.82% | 95.91% | 90.84% | 96.88% | 94.56% |
+| lsun | odin | 96.42% | 99.04% | 95.71% | 99.18% | 98.59% |
+| gaussian | msp | 85.40% | 97.36% | 95.21% | 99.74% | 67.13% |
+| gaussian | odin | 100.00% | 99.77% | 99.52% | 99.98% | 92.74% |
+| uniform | msp | 55.50% | 95.12% | 93.11% | 99.53% | 48.83% |
+| uniform | odin | 100.00% | 99.53% | 98.82% | 99.96% | 88.47% |
+| AVERAGE | msp | 61.00% | 94.17% | 89.86% | 94.65% | 79.28% |
+| AVERAGE | odin | 83.90% | 95.94% | 92.67% | 93.88% | 93.77% |
+
+Saved baseline/ODIN reports: {'json': './output/experiments/baseline/baseline_odin_densenet_cifar10.json', 'csv': './output/experiments/baseline/baseline_odin_densenet_cifar10.csv', 'md': './output/experiments/baseline/baseline_odin_densenet_cifar10.md'}
+
+============================================================
+[Stage 2] Original Mahalanobis Pipeline (DenseNet-100 / CIFAR-10)
+============================================================
+--- [2.1] Generate_Adversarial.py (--attack all) ---
+Namespace(model='densenet', dataset='cifar10', attack='all', batch_size=200, data_path='./data', verbose=True, gpu=0, seed=0)
+>> Applying attack fgsm on dataset cifar10
+fgsm:   0%|          | 0/50 [00:00<?, ?it/s]fgsm:   2%|▏         | 1/50 [00:00<00:44,  1.11it/s]fgsm:   4%|▍         | 2/50 [00:01<00:24,  1.98it/s]fgsm:   6%|▌         | 3/50 [00:01<00:17,  2.64it/s]fgsm:   8%|▊         | 4/50 [00:01<00:14,  3.15it/s]fgsm:  10%|█         | 5/50 [00:01<00:12,  3.52it/s]fgsm:  12%|█▏        | 6/50 [00:02<00:11,  3.79it/s]fgsm:  14%|█▍        | 7/50 [00:02<00:11,  3.83it/s]fgsm:  16%|█▌        | 8/50 [00:02<00:10,  4.01it/s]fgsm:  18%|█▊        | 9/50 [00:02<00:09,  4.13it/s]fgsm:  20%|██        | 10/50 [00:02<00:09,  4.23it/s]fgsm:  22%|██▏       | 11/50 [00:03<00:09,  4.29it/s]fgsm:  24%|██▍       | 12/50 [00:03<00:08,  4.33it/s]fgsm:  26%|██▌       | 13/50 [00:03<00:08,  4.36it/s]fgsm:  28%|██▊       | 14/50 [00:03<00:08,  4.37it/s]fgsm:  30%|███       | 15/50 [00:04<00:07,  4.39it/s]fgsm:  32%|███▏      | 16/50 [00:04<00:07,  4.40it/s]fgsm:  34%|███▍      | 17/50 [00:04<00:07,  4.39it/s]fgsm:  36%|███▌      | 18/50 [00:04<00:07,  4.39it/s]fgsm:  38%|███▊      | 19/50 [00:05<00:07,  4.39it/s]fgsm:  40%|████      | 20/50 [00:05<00:06,  4.39it/s]fgsm:  42%|████▏     | 21/50 [00:05<00:06,  4.39it/s]fgsm:  44%|████▍     | 22/50 [00:05<00:06,  4.39it/s]fgsm:  46%|████▌     | 23/50 [00:05<00:06,  4.39it/s]fgsm:  48%|████▊     | 24/50 [00:06<00:05,  4.39it/s]fgsm:  50%|█████     | 25/50 [00:06<00:05,  4.39it/s]fgsm:  52%|█████▏    | 26/50 [00:06<00:05,  4.34it/s]fgsm:  54%|█████▍    | 27/50 [00:06<00:05,  4.35it/s]fgsm:  56%|█████▌    | 28/50 [00:07<00:05,  4.36it/s]fgsm:  58%|█████▊    | 29/50 [00:07<00:04,  4.37it/s]fgsm:  60%|██████    | 30/50 [00:07<00:04,  4.38it/s]fgsm:  62%|██████▏   | 31/50 [00:07<00:04,  4.38it/s]fgsm:  64%|██████▍   | 32/50 [00:07<00:04,  4.38it/s]fgsm:  66%|██████▌   | 33/50 [00:08<00:03,  4.38it/s]fgsm:  68%|██████▊   | 34/50 [00:08<00:03,  4.38it/s]fgsm:  70%|███████   | 35/50 [00:08<00:03,  4.39it/s]fgsm:  72%|███████▏  | 36/50 [00:08<00:03,  4.32it/s]fgsm:  74%|███████▍  | 37/50 [00:09<00:02,  4.34it/s]fgsm:  76%|███████▌  | 38/50 [00:09<00:02,  4.35it/s]fgsm:  78%|███████▊  | 39/50 [00:09<00:02,  4.34it/s]fgsm:  80%|████████  | 40/50 [00:09<00:02,  4.35it/s]fgsm:  82%|████████▏ | 41/50 [00:10<00:02,  4.36it/s]fgsm:  84%|████████▍ | 42/50 [00:10<00:01,  4.37it/s]fgsm:  86%|████████▌ | 43/50 [00:10<00:01,  4.38it/s]fgsm:  88%|████████▊ | 44/50 [00:10<00:01,  4.39it/s]fgsm:  90%|█████████ | 45/50 [00:10<00:01,  4.39it/s]fgsm:  92%|█████████▏| 46/50 [00:11<00:00,  4.39it/s]fgsm:  94%|█████████▍| 47/50 [00:11<00:00,  4.40it/s]fgsm:  96%|█████████▌| 48/50 [00:11<00:00,  4.40it/s]fgsm:  98%|█████████▊| 49/50 [00:11<00:00,  4.40it/s]fgsm: 100%|██████████| 50/50 [00:12<00:00,  4.40it/s]fgsm: 100%|██████████| 50/50 [00:12<00:00,  4.12it/s]
+Adversarial Noise:(0.25)
+
+Final Accuracy: 9409/10000 (94.09%)
+
+Adversarial Accuracy: 1599/10000 (15.99%)
+
+Noisy Accuracy: 9239/10000 (92.39%)
+
+>> Applying attack deepfool on dataset cifar10
+deepfool:   0%|          | 0/50 [00:00<?, ?it/s]deepfool:   2%|▏         | 1/50 [00:24<20:21, 24.94s/it]deepfool:   4%|▍         | 2/50 [00:48<19:05, 23.87s/it]deepfool:   6%|▌         | 3/50 [01:13<19:04, 24.36s/it]deepfool:   8%|▊         | 4/50 [01:37<18:42, 24.41s/it]deepfool:  10%|█         | 5/50 [02:02<18:34, 24.77s/it]deepfool:  12%|█▏        | 6/50 [02:27<18:10, 24.79s/it]deepfool:  14%|█▍        | 7/50 [02:53<17:57, 25.05s/it]deepfool:  16%|█▌        | 8/50 [03:18<17:29, 24.98s/it]deepfool:  18%|█▊        | 9/50 [03:38<16:04, 23.53s/it]deepfool:  20%|██        | 10/50 [04:01<15:35, 23.39s/it]deepfool:  22%|██▏       | 11/50 [04:27<15:45, 24.23s/it]deepfool:  24%|██▍       | 12/50 [04:48<14:46, 23.33s/it]deepfool:  26%|██▌       | 13/50 [05:09<13:52, 22.49s/it]deepfool:  28%|██▊       | 14/50 [05:34<13:52, 23.12s/it]deepfool:  30%|███       | 15/50 [05:59<13:53, 23.82s/it]deepfool:  32%|███▏      | 16/50 [06:24<13:39, 24.12s/it]deepfool:  34%|███▍      | 17/50 [06:49<13:28, 24.50s/it]deepfool:  36%|███▌      | 18/50 [07:14<13:04, 24.52s/it]deepfool:  38%|███▊      | 19/50 [07:38<12:34, 24.33s/it]deepfool:  40%|████      | 20/50 [08:04<12:26, 24.88s/it]deepfool:  42%|████▏     | 21/50 [08:29<12:02, 24.92s/it]deepfool:  44%|████▍     | 22/50 [08:55<11:50, 25.38s/it]deepfool:  46%|████▌     | 23/50 [09:20<11:18, 25.13s/it]deepfool:  48%|████▊     | 24/50 [09:45<10:49, 24.99s/it]deepfool:  50%|█████     | 25/50 [10:10<10:27, 25.10s/it]deepfool:  52%|█████▏    | 26/50 [10:33<09:49, 24.56s/it]deepfool:  54%|█████▍    | 27/50 [10:58<09:23, 24.51s/it]deepfool:  56%|█████▌    | 28/50 [11:21<08:54, 24.30s/it]deepfool:  58%|█████▊    | 29/50 [11:46<08:31, 24.35s/it]deepfool:  60%|██████    | 30/50 [12:10<08:04, 24.22s/it]deepfool:  62%|██████▏   | 31/50 [12:33<07:35, 23.97s/it]deepfool:  64%|██████▍   | 32/50 [12:59<07:20, 24.47s/it]deepfool:  66%|██████▌   | 33/50 [13:23<06:56, 24.47s/it]deepfool:  68%|██████▊   | 34/50 [13:48<06:30, 24.42s/it]deepfool:  70%|███████   | 35/50 [14:11<06:02, 24.15s/it]deepfool:  72%|███████▏  | 36/50 [14:37<05:44, 24.57s/it]deepfool:  74%|███████▍  | 37/50 [15:02<05:22, 24.81s/it]deepfool:  76%|███████▌  | 38/50 [15:28<05:00, 25.01s/it]deepfool:  78%|███████▊  | 39/50 [15:52<04:33, 24.87s/it]deepfool:  80%|████████  | 40/50 [16:16<04:06, 24.66s/it]deepfool:  82%|████████▏ | 41/50 [16:42<03:44, 24.96s/it]deepfool:  84%|████████▍ | 42/50 [17:06<03:18, 24.81s/it]deepfool:  86%|████████▌ | 43/50 [17:31<02:54, 24.91s/it]deepfool:  88%|████████▊ | 44/50 [17:56<02:29, 24.84s/it]deepfool:  90%|█████████ | 45/50 [18:21<02:04, 24.94s/it]deepfool:  92%|█████████▏| 46/50 [18:48<01:42, 25.51s/it]deepfool:  94%|█████████▍| 47/50 [19:13<01:15, 25.28s/it]deepfool:  96%|█████████▌| 48/50 [19:38<00:50, 25.19s/it]deepfool:  98%|█████████▊| 49/50 [20:05<00:25, 25.81s/it]deepfool: 100%|██████████| 50/50 [20:31<00:00, 25.93s/it]deepfool: 100%|██████████| 50/50 [20:31<00:00, 24.64s/it]
+Adversarial Noise:(0.11)
+
+Final Accuracy: 9409/10000 (94.09%)
+
+Adversarial Accuracy: 18/10000 (0.18%)
+
+Noisy Accuracy: 9262/10000 (92.62%)
+
+>> Applying attack bim on dataset cifar10
+bim:   0%|          | 0/50 [00:00<?, ?it/s]bim:   2%|▏         | 1/50 [00:01<00:50,  1.04s/it]bim:   4%|▍         | 2/50 [00:01<00:44,  1.09it/s]bim:   6%|▌         | 3/50 [00:02<00:41,  1.13it/s]bim:   8%|▊         | 4/50 [00:03<00:39,  1.16it/s]bim:  10%|█         | 5/50 [00:04<00:38,  1.17it/s]bim:  12%|█▏        | 6/50 [00:05<00:37,  1.18it/s]bim:  14%|█▍        | 7/50 [00:06<00:36,  1.19it/s]bim:  16%|█▌        | 8/50 [00:06<00:35,  1.19it/s]bim:  18%|█▊        | 9/50 [00:07<00:34,  1.19it/s]bim:  20%|██        | 10/50 [00:08<00:33,  1.19it/s]bim:  22%|██▏       | 11/50 [00:09<00:32,  1.19it/s]bim:  24%|██▍       | 12/50 [00:10<00:31,  1.20it/s]bim:  26%|██▌       | 13/50 [00:11<00:30,  1.20it/s]bim:  28%|██▊       | 14/50 [00:11<00:30,  1.20it/s]bim:  30%|███       | 15/50 [00:12<00:29,  1.20it/s]bim:  32%|███▏      | 16/50 [00:13<00:28,  1.20it/s]bim:  34%|███▍      | 17/50 [00:14<00:27,  1.20it/s]bim:  36%|███▌      | 18/50 [00:15<00:26,  1.20it/s]bim:  38%|███▊      | 19/50 [00:16<00:25,  1.20it/s]bim:  40%|████      | 20/50 [00:16<00:25,  1.20it/s]bim:  42%|████▏     | 21/50 [00:17<00:24,  1.20it/s]bim:  44%|████▍     | 22/50 [00:18<00:23,  1.20it/s]bim:  46%|████▌     | 23/50 [00:19<00:22,  1.20it/s]bim:  48%|████▊     | 24/50 [00:20<00:21,  1.20it/s]bim:  50%|█████     | 25/50 [00:21<00:20,  1.20it/s]bim:  52%|█████▏    | 26/50 [00:21<00:20,  1.20it/s]bim:  54%|█████▍    | 27/50 [00:22<00:19,  1.20it/s]bim:  56%|█████▌    | 28/50 [00:23<00:18,  1.20it/s]bim:  58%|█████▊    | 29/50 [00:24<00:17,  1.20it/s]bim:  60%|██████    | 30/50 [00:25<00:16,  1.20it/s]bim:  62%|██████▏   | 31/50 [00:26<00:15,  1.20it/s]bim:  64%|██████▍   | 32/50 [00:26<00:15,  1.20it/s]bim:  66%|██████▌   | 33/50 [00:27<00:14,  1.20it/s]bim:  68%|██████▊   | 34/50 [00:28<00:13,  1.20it/s]bim:  70%|███████   | 35/50 [00:29<00:12,  1.20it/s]bim:  72%|███████▏  | 36/50 [00:30<00:11,  1.20it/s]bim:  74%|███████▍  | 37/50 [00:31<00:10,  1.20it/s]bim:  76%|███████▌  | 38/50 [00:31<00:10,  1.20it/s]bim:  78%|███████▊  | 39/50 [00:32<00:09,  1.20it/s]bim:  80%|████████  | 40/50 [00:33<00:08,  1.20it/s]bim:  82%|████████▏ | 41/50 [00:34<00:07,  1.20it/s]bim:  84%|████████▍ | 42/50 [00:35<00:06,  1.20it/s]bim:  86%|████████▌ | 43/50 [00:36<00:05,  1.20it/s]bim:  88%|████████▊ | 44/50 [00:36<00:05,  1.20it/s]bim:  90%|█████████ | 45/50 [00:37<00:04,  1.20it/s]bim:  92%|█████████▏| 46/50 [00:38<00:03,  1.20it/s]bim:  94%|█████████▍| 47/50 [00:39<00:02,  1.20it/s]bim:  96%|█████████▌| 48/50 [00:40<00:01,  1.20it/s]bim:  98%|█████████▊| 49/50 [00:41<00:00,  1.20it/s]bim: 100%|██████████| 50/50 [00:42<00:00,  1.18it/s]bim: 100%|██████████| 50/50 [00:42<00:00,  1.19it/s]
+Adversarial Noise:(0.05)
+
+Final Accuracy: 9409/10000 (94.09%)
+
+Adversarial Accuracy: 8643/10000 (86.43%)
+
+Noisy Accuracy: 9205/10000 (92.05%)
+
+>> Applying attack cwl2 on dataset cifar10
+cwl2:   0%|          | 0/50 [00:00<?, ?it/s]cwl2:   2%|▏         | 1/50 [00:25<20:25, 25.02s/it]cwl2:   4%|▍         | 2/50 [00:50<20:04, 25.10s/it]cwl2:   6%|▌         | 3/50 [01:15<19:40, 25.11s/it]cwl2:   8%|▊         | 4/50 [01:40<19:19, 25.21s/it]cwl2:  10%|█         | 5/50 [02:05<18:54, 25.21s/it]cwl2:  12%|█▏        | 6/50 [02:30<18:26, 25.15s/it]cwl2:  14%|█▍        | 7/50 [02:56<18:01, 25.14s/it]cwl2:  16%|█▌        | 8/50 [03:20<17:33, 25.08s/it]cwl2:  18%|█▊        | 9/50 [03:45<17:07, 25.05s/it]cwl2:  20%|██        | 10/50 [04:10<16:40, 25.01s/it]cwl2:  22%|██▏       | 11/50 [04:35<16:14, 24.99s/it]cwl2:  24%|██▍       | 12/50 [05:00<15:51, 25.04s/it]cwl2:  26%|██▌       | 13/50 [05:26<15:27, 25.07s/it]cwl2:  28%|██▊       | 14/50 [05:51<15:04, 25.12s/it]cwl2:  30%|███       | 15/50 [06:16<14:39, 25.14s/it]cwl2:  32%|███▏      | 16/50 [06:41<14:14, 25.14s/it]cwl2:  34%|███▍      | 17/50 [07:06<13:47, 25.09s/it]cwl2:  36%|███▌      | 18/50 [07:31<13:21, 25.05s/it]cwl2:  38%|███▊      | 19/50 [07:56<12:56, 25.05s/it]cwl2:  40%|████      | 20/50 [08:21<12:32, 25.09s/it]cwl2:  42%|████▏     | 21/50 [08:47<12:11, 25.21s/it]cwl2:  44%|████▍     | 22/50 [09:12<11:44, 25.16s/it]cwl2:  46%|████▌     | 23/50 [09:37<11:17, 25.09s/it]cwl2:  48%|████▊     | 24/50 [10:02<10:53, 25.15s/it]cwl2:  50%|█████     | 25/50 [10:27<10:28, 25.13s/it]cwl2:  52%|█████▏    | 26/50 [10:52<10:00, 25.04s/it]cwl2:  54%|█████▍    | 27/50 [11:17<09:34, 24.98s/it]cwl2:  56%|█████▌    | 28/50 [11:42<09:08, 24.95s/it]cwl2:  58%|█████▊    | 29/50 [12:07<08:44, 24.96s/it]cwl2:  60%|██████    | 30/50 [12:32<08:19, 24.97s/it]cwl2:  62%|██████▏   | 31/50 [12:57<07:53, 24.94s/it]cwl2:  64%|██████▍   | 32/50 [13:21<07:28, 24.93s/it]cwl2:  66%|██████▌   | 33/50 [13:46<07:03, 24.93s/it]cwl2:  68%|██████▊   | 34/50 [14:11<06:38, 24.93s/it]cwl2:  70%|███████   | 35/50 [14:36<06:14, 24.94s/it]cwl2:  72%|███████▏  | 36/50 [15:01<05:49, 24.96s/it]cwl2:  74%|███████▍  | 37/50 [15:26<05:23, 24.92s/it]cwl2:  76%|███████▌  | 38/50 [15:51<04:57, 24.80s/it]cwl2:  78%|███████▊  | 39/50 [16:15<04:32, 24.78s/it]cwl2:  80%|████████  | 40/50 [16:40<04:08, 24.85s/it]cwl2:  82%|████████▏ | 41/50 [17:05<03:44, 24.91s/it]cwl2:  84%|████████▍ | 42/50 [17:30<03:19, 24.92s/it]cwl2:  86%|████████▌ | 43/50 [17:55<02:54, 24.91s/it]cwl2:  88%|████████▊ | 44/50 [18:20<02:29, 24.93s/it]cwl2:  90%|█████████ | 45/50 [18:45<02:04, 24.93s/it]cwl2:  92%|█████████▏| 46/50 [19:10<01:39, 24.86s/it]cwl2:  94%|█████████▍| 47/50 [19:35<01:14, 24.88s/it]cwl2:  96%|█████████▌| 48/50 [20:00<00:49, 24.90s/it]cwl2:  98%|█████████▊| 49/50 [20:25<00:24, 24.91s/it]cwl2: 100%|██████████| 50/50 [20:50<00:00, 24.92s/it]cwl2: 100%|██████████| 50/50 [20:50<00:00, 25.01s/it]
+Adversarial Noise:(0.07)
+
+Final Accuracy: 9409/10000 (94.09%)
+
+Adversarial Accuracy: 661/10000 (6.61%)
+
+Noisy Accuracy: 9409/10000 (94.09%)
+
+--- [2.2] Generate Mahalanobis Scores (skipping missing malaria/malaria2) ---
+>> Training on in-dataset cifar10
+
+ Training Accuracy:(99.80%)
+
+>> Testing on dataset cifar10
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_cifar10.npy
+>> Testing on dataset svhn
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_svhn.npy
+>> Testing on dataset cifar100
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_cifar100.npy
+>> Testing on dataset imagenet_resize
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_imagenet_resize.npy
+>> Testing on dataset lsun_resize
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_lsun_resize.npy
+>> Testing on dataset fgsm
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_fgsm.npy
+>> Testing on dataset bim
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_bim.npy
+>> Testing on dataset deepfool
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_deepfool.npy
+>> Testing on dataset cwl2
+>> Layer 0
+>> Layer 1
+>> Layer 2
+>> Layer 3
+>> Writing cumulative results to ./output/scores/densenet_cifar10/Mahalanobis_0.01_cifar10_cwl2.npy
+--- [2.3] Layer_Accuracies.py ---
+Namespace(model='densenet', in_data='cifar10', out_data='all', test_noise=0.01, score_path='./output/scores/', verbose=True)
+{'svhn': array([0.03226798, 0.55558543, 0.84872465, 0.87880301]), 'imagenet_resize': array([0.0563, 0.4006, 0.3177, 0.1234]), 'lsun_resize': array([0.0704, 0.2684, 0.1858, 0.0498]), 'fgsm': array([0.05562914, 0.22503311, 0.14423841, 0.02688742]), 'deepfool': array([0.05154074, 0.18390174, 0.06535804, 0.05044413]), 'bim': array([0.05379747, 0.43670886, 0.02531646, 0.00316456]), 'cwl2': array([0.0537523 , 0.25046041, 0.07769337, 0.05478821])}
+{'svhn': array([0.46382871, 0.93287636, 0.97107734, 0.97854344]), 'imagenet_resize': array([0.52878042, 0.83813424, 0.85324178, 0.7652882 ]), 'lsun_resize': array([0.59909649, 0.7924547 , 0.82405949, 0.7403127 ]), 'fgsm': array([0.50577121, 0.89557979, 0.87726017, 0.7600869 ]), 'deepfool': array([0.49884062, 0.55867699, 0.47448367, 0.4992522 ]), 'bim': array([0.4799981 , 0.78027706, 0.41268204, 0.38165024]), 'cwl2': array([0.49764834, 0.58927538, 0.48637634, 0.5112817 ])}
+--- [2.4] Regression.py (train_data=fgsm) ---
+Namespace(model='densenet', in_data='cifar10', train_data='fgsm', out_data='all', test_noise=0.01, score_path='./output/scores/', verbose=True)
+>> Training logistic regression on in_data cifar10 with out set fgsm
+>> Evaluating trained ensemble on out-dataset svhn
+TNR @ TPR95: 0.045520897357098966
+AUROC: 0.12820221074062693
+>> Evaluating trained ensemble on out-dataset imagenet_resize
+TNR @ TPR95: 0.6152
+AUROC: 0.8950307
+>> Evaluating trained ensemble on out-dataset lsun_resize
+TNR @ TPR95: 0.5006999999999999
+AUROC: 0.87686668
+>> Evaluating trained ensemble on out-dataset fgsm
+TNR @ TPR95: 0.8019867549668874
+AUROC: 0.9628976953642384
+>> Evaluating trained ensemble on out-dataset deepfool
+TNR @ TPR95: 0.15363526702489305
+AUROC: 0.5501410680995723
+>> Evaluating trained ensemble on out-dataset bim
+TNR @ TPR95: 0.4113924050632911
+AUROC: 0.8075106012658229
+>> Evaluating trained ensemble on out-dataset cwl2
+TNR @ TPR95: 0.21339779005524862
+AUROC: 0.5839657688766113
+{'svhn': np.float64(0.045520897357098966), 'imagenet_resize': np.float64(0.6152), 'lsun_resize': np.float64(0.5006999999999999), 'fgsm': np.float64(0.8019867549668874), 'deepfool': np.float64(0.15363526702489305), 'bim': np.float64(0.4113924050632911), 'cwl2': np.float64(0.21339779005524862)}
+{'svhn': 0.12820221074062693, 'imagenet_resize': 0.8950307, 'lsun_resize': 0.87686668, 'fgsm': 0.9628976953642384, 'deepfool': 0.5501410680995723, 'bim': 0.8075106012658229, 'cwl2': 0.5839657688766113}
+
+============================================================
+[Stage 3] Adversarial OOD Training (FGSM, 100 epochs, lr=0.1) + Eval
+============================================================
+--- [3.1] Train: k_plus_1 + fgsm ---
+Config: dataset=cifar10 (K=10) | net=densenet | mode=k_plus_1 | attack=fgsm (eps=0.0314, steps=7) | lambda_ood=0.5 | device=cuda:0 | epochs=100
+[Epoch 001/100] lr=0.10000->0.09998 | Train Loss=2.1039 (ID=1.5732, OOD=1.0614) ID Acc=41.59% Adv Det=99.42% OOD Conf=0.9927 | Val Loss=17.1156 ID Acc=0.23% Adv Det=99.73% OOD Conf=0.9967
+  -> Saved new best checkpoint (score=0.4998) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 002/100] lr=0.09998->0.09990 | Train Loss=1.1048 (ID=1.1026, OOD=0.0043) ID Acc=60.29% Adv Det=99.90% OOD Conf=0.9986 | Val Loss=17.9734 ID Acc=1.93% Adv Det=100.00% OOD Conf=1.0000
+  -> Saved new best checkpoint (score=0.5097) to './pre_trained_adv/densenet_cifar10_k_plus_1_fgsm_best.pth'
+[Epoch 003/100] lr=0.09990->0.09978 | Train Loss=0.8809 (ID=0.8793, OOD=0.0032) ID Acc=68.81% Adv Det=99.90% OOD Conf=0.9985 | Val Loss=20.0774 ID Acc=0.31% Adv Det=100.00% OOD Conf=1.0000
+[Epoch 004/100] lr=0.09978->0.09961 | Train Loss=0.7379 (ID=0.7369, OOD=0.0021) ID Acc=74.06% Adv Det=99.93% OOD Conf=0.9989 | Val Loss=58.9669 ID Acc=0.00% Adv Det=100.00% OOD Conf=1.0000
+[Epoch 005/100] lr=0.09961->0.09938 | Train Loss=0.6292 (ID=0.6286, OOD=0.0013) ID Acc=78.14% Adv Det=99.97% OOD Conf=0.9993 | Val Loss=109.5156 ID Acc=0.00% Adv Det=100.00% OOD Conf=1.0000
